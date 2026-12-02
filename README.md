@@ -26,9 +26,10 @@
 <!-- [20261202 by jsk] 대상 검색·호핑 성도·장비 선택을 개선한 무료 APK로 연결함. -->
 <!-- [20261202 by jsk] 마라톤 현장 추천 및 관측 기록을 개선한 v1.9.3 APK로 연결함. -->
 <!-- [20261202 by jsk] 하늘지도와 호핑 성도에 밝은 별의 실측 색과 빛 번짐을 반영한 v1.9.4 APK로 연결함. -->
+<!-- [20261202 by jsk] 성도 화면과 장비 조작을 개선한 v1.9.5의 직접 다운로드 및 사진 사용법을 연결함. -->
 | 앱 | 버전 | 설치 파일 |
 | --- | --- | --- |
-| 메시에 별애별곡 · Conquer Messier | v1.9.4 | [APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/messier-sky-v1.9.4/MessierSky-v1.9.4.apk) · [사진 사용법](docs/messier-sky/README.md) |
+| 메시에 별애별곡 · Conquer Messier | v1.9.5 | [APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/messier-sky-v1.9.5/MessierSky-v1.9.5.apk) · [사진 사용법](docs/messier-sky/README.md) |
 | 별하늘 · Stellar Touch | v0.1.1 (시험판) | [ARM64 APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/stellar-touch-v0.1.1/StellarTouch-v0.1.1.apk) |
 | 피포코 · 피크샷 | v0.4.1 (테스트) | [APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/pipoco-v0.4.1/Pipoco-v0.4.1.apk) |
 | 동네 쉐어 · Neighborhood Share (세탁방·장보기) | v0.2.0 (체험판) | [APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/laundry-share-v0.2.0/LaundryShare-v0.2.0.apk) |
