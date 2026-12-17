@@ -10,16 +10,16 @@
 
 **맡길 일만 적으면, 포크가 알맞은 AI에 나눠 줘요.**
 
-**[FORK v0.4.0 받기](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.4.0.apk)**
+**[FORK v0.4.1 받기](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.4.1.apk)**
 
 [1. 설치하기](#1-설치하기) · [2. 일 맡기기](#2-일-맡기기) · [3. 바로 실행되게 하기](#3-바로-실행되게-하기) · [4. 번역 확인하고 메모로 보내기](#4-번역-확인하고-메모로-보내기) · [5. 언어와 업데이트](#5-언어와-업데이트)
 
-Android 8.0 이상에서 쓸 수 있어요. 화면은 v0.4.0과 Android 14 가상 기기에서 찍었어요. 휴대폰마다 설치 창의 모양과 글자가 조금 다를 수 있어요.
+Android 8.0 이상에서 쓸 수 있어요. 화면은 v0.4.1과 Android 14 가상 기기에서 찍었어요. 휴대폰마다 설치 창의 모양과 글자가 조금 다를 수 있어요.
 
 ## 1. 설치하기
 
-1. 휴대폰에서 위 **FORK v0.4.0 받기**를 누르세요. GitHub에 로그인할 필요가 없어요.
-2. 다운로드가 끝나면 **열기**를 누르세요. 알림을 닫았다면 **내 파일 → 다운로드**에서 **FORK-v0.4.0.apk**를 누르세요.
+1. 휴대폰에서 위 **FORK v0.4.1 받기**를 누르세요. GitHub에 로그인할 필요가 없어요.
+2. 다운로드가 끝나면 **열기**를 누르세요. 알림을 닫았다면 **내 파일 → 다운로드**에서 **FORK-v0.4.1.apk**를 누르세요.
 3. 처음에 설치를 허용하라는 창이 나오면 **설정**을 누르고 **이 출처 허용**을 켠 뒤, 뒤로 돌아와 **설치**를 누르세요.
 
 갤럭시에서 **‘보안 위험 자동 차단’**이 켜져 있으면 공식 스토어 밖에서 받은 앱은 설치가 막힐 수 있어요. [삼성전자서비스 설치 안내](https://www.samsungsvc.co.kr/solution/1711930)
@@ -80,4 +80,4 @@ Gemini 무료 구간에 보낸 내용은 Google 제품 개선에 쓰일 수 있�
 - 남은 횟수는 추정치예요. 실제 한도는 각 AI 회사가 정해요.
 - FORK는 독립 앱이며, 연결하는 AI 회사들과 제휴하지 않았어요.
 
-[FORK v0.4.0 받기](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.4.0.apk) · [전체 앱 다운로드](../../README.md)
+[FORK v0.4.1 받기](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.4.1.apk) · [전체 앱 다운로드](../../README.md)

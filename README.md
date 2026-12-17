@@ -33,9 +33,10 @@
 <!-- [20261216 by jsk] 알맞은 AI에 일을 나눠 주는 FORK v0.2.0의 시험 설치 링크와 사진 사용법을 추가함. -->
 <!-- [20261217 by jsk] 번역 결과 대조와 메모 앱 전달을 넣은 FORK v0.3.0으로 다운로드 링크를 바꿈. -->
 <!-- [20261217 by jsk] 다른 AI를 포크 아래쪽 창으로 열고 답을 되돌려 받는 FORK v0.4.0으로 다운로드 링크를 바꿈. -->
+<!-- [20261217 by jsk] 움직이는 캐릭터를 3D로 바꾼 FORK v0.4.1로 다운로드 링크를 바꿈. -->
 | 앱 | 버전 | 설치 파일 |
 | --- | --- | --- |
-| FORK · 포크 (AI 나눠 맡기기) | v0.4.0 (시험판) | [APK 다운로드](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.4.0.apk) · [사진 사용법](docs/fork/README.md) |
+| FORK · 포크 (AI 나눠 맡기기) | v0.4.1 (시험판) | [APK 다운로드](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.4.1.apk) · [사진 사용법](docs/fork/README.md) |
 | 우리집 큰버튼 | v0.1.0 (갤럭시 시험판) | [APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/easy-family-v0.1.0/EasyFamilyPhone-v0.1.0.apk) · [부모님용 사진 사용법](docs/easy-family/README.md) |
 | 메시에 별애별곡 · Conquer Messier | v1.9.6 | [APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/messier-sky-v1.9.6/MessierSky-v1.9.6.apk) · [사진 사용법](docs/messier-sky/README.md) |
 | 별하늘 · Stellar Touch | v0.1.1 (시험판) | [ARM64 APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/stellar-touch-v0.1.1/StellarTouch-v0.1.1.apk) |
