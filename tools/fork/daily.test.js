@@ -21,3 +21,17 @@ const s = sum([
 ], day, k);
 assert.deepStrictEqual(s, { day, devices: 2, items: { 'chatgpt|research|app': [3, 1, 2], 'groq|coding|api': [1, 0, 1] } });
 console.log('시험 통과');
+
+// 외부 입력값: 회사별 최고 모델 고르기
+const { bestByService } = require('./external');
+const best = bestByService([
+  { model_name: 'GPT-A', organization: 'openai', rating: 1480.1, vote_count: 10, rank: 3 },
+  { model_name: 'GPT-B', organization: 'openai', rating: 1490.5, vote_count: 20, rank: 2 },
+  { model_name: 'Gemini', organization: 'google', rating: 1500, vote_count: 30, rank: 1 },
+  { model_name: 'Other', organization: 'nobody', rating: 1600, vote_count: 1, rank: 0 },
+]);
+assert.strictEqual(best.chatgpt.model, 'GPT-B');
+assert.strictEqual(best.dots.rating, 1490.5);
+assert.strictEqual(best.gemini.model, 'Gemini');
+assert.ok(!('nobody' in best) && Object.keys(best).every(k => k !== 'Other'));
+console.log('외부 입력값 시험 통과');

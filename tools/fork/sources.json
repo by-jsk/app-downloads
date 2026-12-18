@@ -1,0 +1,25 @@
+{
+ "note": "FORK 외부 입력값 출처 (fork-android 기획서 5장 2) 입력값 출처 v2.3). 앱스토어는 한국 스토어 앱 번호, Arena는 회사(organization) 이름과 분야별 (config, category).",
+ "appstore": {
+  "chatgpt": 6448311069, "dots": 6448311069, "gemini": 6477489729, "nano": 6477489729, "claude": 6473753684, "duet": 6803276000,
+  "perplexity": 1668000334, "deepl": 1552407475, "ms_copilot": 541164041, "copilot": 1477376905, "grok": 6670324846,
+  "deepseek": 6737597349, "modu_gov": 1615345993, "modu_call": 1615345993, "modu_kt": 6824723650, "pickle": 6795790129,
+  "muse": 6760173601, "suno": 6480136315, "ideogram": 6476790495, "google_ai": 284815942, "phone_translate": 414706506
+ },
+ "arena_org": {
+  "openai": ["chatgpt", "dots"], "google": ["gemini", "google_ai", "gemini_cli", "nano"], "anthropic": ["claude", "duet"],
+  "meta": ["muse"], "xai": ["grok"], "deepseek": ["deepseek"], "zai": ["zai"], "microsoft": ["ms_copilot"],
+  "perplexity": ["perplexity"], "ideogram": ["ideogram"]
+ },
+ "arena_domain": {
+  "gov_public": ["text_style_control", "industry_legal_and_government"],
+  "mail_calendar": ["text_style_control", "industry_business_and_management_and_financial_operations"],
+  "office_doc": ["document_style_control", "overall"],
+  "deep_research": ["search_style_control", "overall"],
+  "translation_lang": ["text_style_control", "korean"],
+  "coding_debug": ["text_style_control", "coding"],
+  "sql_data": ["text_style_control", "coding"],
+  "image_design": ["text_to_image", "overall"],
+  "media_sns_content": ["text_style_control", "creative_writing"]
+ }
+}

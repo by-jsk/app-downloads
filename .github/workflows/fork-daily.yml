@@ -1,4 +1,4 @@
-# FORK 사용자 평가 매일 수집 (fork-android 기획서 10장 매일 집계 ③)
+# FORK 매일 수집: 사용자 평가(기획서 10장 ③)와 외부 입력값(5장 2) 입력값 출처 v2.3)
 # 비밀값 FIREBASE_SERVICE_ACCOUNT: fork-41daf 프로젝트의 읽기 전용 서비스 계정(fork-daily, Cloud Datastore 뷰어) 키
 name: FORK daily
 
@@ -31,9 +31,13 @@ jobs:
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: node tools/fork/daily.js ${{ github.event.inputs.day }}
+      - name: 외부 입력값 모으기 (앱스토어 평점, Arena 순위)
+        if: ${{ !cancelled() }}
+        run: node tools/fork/external.js
       - name: 올리기
+        if: always()
         run: |
-          git add data/fork/daily data/fork/totals.json
+          git add -A data/fork
           if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
-          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "[$(TZ=Asia/Seoul date +%Y%m%d) by jsk] FORK 평가 매일 수집"
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "[$(TZ=Asia/Seoul date +%Y%m%d) by jsk] FORK 평가·외부 입력값 매일 수집"
           git push
