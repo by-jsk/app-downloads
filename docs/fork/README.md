@@ -10,7 +10,7 @@
 
 **적고 누르면 끝이에요. 로그인도 키도 필요 없어요.**
 
-**[FORK v0.9.1 받기](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.9.1.apk)**
+**[FORK v0.9.2 받기](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.9.2.apk)**
 
 ## 쓰는 법
 
@@ -35,6 +35,8 @@ AI 회사 화면에서 로그인 창이 뜨면 닫아도 돼요. 크롬이 설�
 번역은 휴대폰 안에서 해요. 처음 한 번은 와이파이에서 30MB쯤 받아요. 번호와 금액이 원문과 달라지면 알려 드려요.
 
 <img src="images/translate.png" alt="번역 결과와 복사, 공유 버튼이 보이는 화면" width="340">
+
+AI 순위는 애플 앱스토어 평점, Arena(lmarena.ai) 공개 성능 순위, FORK 사용자 평가로 매일 새벽 다시 계산돼요. 일부 값은 아직 추정값이라 '시험 순위'로 표시돼요.
 
 모두의 AI 순위를 같이 만들고 싶으면 설정에서 **익명 평가 보내기**를 켜세요. 맞아요/틀렸어요를 누른 횟수만 하루 한 번 보내요. 처음에는 꺼져 있어요.
 
