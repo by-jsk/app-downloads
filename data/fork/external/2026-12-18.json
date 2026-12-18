@@ -278,16 +278,6 @@
      "votes": 5227,
      "rank": 48,
      "published": "2026-12-15"
-    },
-    "ms_copilot": {
-     "model": "Phi-4",
-     "org": "microsoft",
-     "rating": 1298.52,
-     "lower": 1281.87,
-     "upper": 1315.18,
-     "votes": 1341,
-     "rank": 307,
-     "published": "2026-12-15"
     }
    }
   },
@@ -413,16 +403,6 @@
      "upper": 1481.6,
      "votes": 1752,
      "rank": 51,
-     "published": "2026-12-15"
-    },
-    "ms_copilot": {
-     "model": "Phi-4",
-     "org": "microsoft",
-     "rating": 1256.01,
-     "lower": 1243.93,
-     "upper": 1268.09,
-     "votes": 2438,
-     "rank": 324,
      "published": "2026-12-15"
     }
    }
@@ -762,16 +742,6 @@
      "votes": 590,
      "rank": 33,
      "published": "2026-12-15"
-    },
-    "ms_copilot": {
-     "model": "Phi-4",
-     "org": "microsoft",
-     "rating": 1196.08,
-     "lower": 1162.15,
-     "upper": 1230.02,
-     "votes": 319,
-     "rank": 253,
-     "published": "2026-12-15"
     }
    }
   },
@@ -898,16 +868,6 @@
      "votes": 2716,
      "rank": 83,
      "published": "2026-12-15"
-    },
-    "ms_copilot": {
-     "model": "Phi-4",
-     "org": "microsoft",
-     "rating": 1305.53,
-     "lower": 1295.6,
-     "upper": 1315.45,
-     "votes": 3305,
-     "rank": 320,
-     "published": "2026-12-15"
     }
    }
   },
@@ -1033,16 +993,6 @@
      "upper": 1514.73,
      "votes": 2716,
      "rank": 83,
-     "published": "2026-12-15"
-    },
-    "ms_copilot": {
-     "model": "Phi-4",
-     "org": "microsoft",
-     "rating": 1305.53,
-     "lower": 1295.6,
-     "upper": 1315.45,
-     "votes": 3305,
-     "rank": 320,
      "published": "2026-12-15"
     }
    }
@@ -1275,16 +1225,6 @@
      "upper": 1453.86,
      "votes": 9505,
      "rank": 56,
-     "published": "2026-12-15"
-    },
-    "ms_copilot": {
-     "model": "Phi-4",
-     "org": "microsoft",
-     "rating": 1209.74,
-     "lower": 1199.99,
-     "upper": 1219.49,
-     "votes": 4062,
-     "rank": 332,
      "published": "2026-12-15"
     }
    }
