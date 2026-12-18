@@ -1,0 +1,32 @@
+{
+ "note": "FORK 앱이 아는 AI 서비스 이름. 매일 수집에서 이 이름만 받는다. fork-android tools/services.json에서 만든다.",
+ "services": [
+  "chatgpt",
+  "claude",
+  "copilot",
+  "deepl",
+  "deepseek",
+  "dots",
+  "duet",
+  "gemini",
+  "gemini_cli",
+  "google_ai",
+  "grok",
+  "groq",
+  "ideogram",
+  "modu_call",
+  "modu_gov",
+  "modu_kakao",
+  "modu_kt",
+  "ms_copilot",
+  "muse",
+  "nano",
+  "openrouter",
+  "perplexity",
+  "phone_ai",
+  "phone_translate",
+  "pickle",
+  "suno",
+  "zai"
+ ]
+}

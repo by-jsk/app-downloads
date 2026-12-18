@@ -1,0 +1,39 @@
+# FORK 사용자 평가 매일 수집 (fork-android 기획서 10장 매일 집계 ③)
+# 비밀값 FIREBASE_SERVICE_ACCOUNT: fork-41daf 프로젝트의 읽기 전용 서비스 계정(fork-daily, Cloud Datastore 뷰어) 키
+name: FORK daily
+
+on:
+  schedule:
+    - cron: '17 19 * * *'        # 한국 시간 새벽 4시 17분
+  workflow_dispatch:
+    inputs:
+      day:
+        description: '모을 날짜 (yyyy-MM-dd, 비우면 한국 시간 어제)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fork-daily
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - name: 시험
+        run: node tools/fork/daily.test.js
+      - name: 평가 모으기
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: node tools/fork/daily.js ${{ github.event.inputs.day }}
+      - name: 올리기
+        run: |
+          git add data/fork/daily data/fork/totals.json
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "[$(TZ=Asia/Seoul date +%Y%m%d) by jsk] FORK 평가 매일 수집"
+          git push
