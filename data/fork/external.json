@@ -158,6 +158,7 @@
   "gov_public": {
    "config": "text_style_control",
    "category": "industry_legal_and_government",
+   "models": 399,
    "services": {
     "gemini": {
      "model": "Gemini 4 Carbon (High)",
@@ -284,6 +285,7 @@
   "mail_calendar": {
    "config": "text_style_control",
    "category": "industry_business_and_management_and_financial_operations",
+   "models": 422,
    "services": {
     "chatgpt": {
      "model": "GPT-6.3 Astra (Max)",
@@ -410,6 +412,7 @@
   "office_doc": {
    "config": "document_style_control",
    "category": "overall",
+   "models": 48,
    "services": {
     "claude": {
      "model": "Claude Fable 5 (High)",
@@ -516,6 +519,7 @@
   "deep_research": {
    "config": "search_style_control",
    "category": "overall",
+   "models": 45,
    "services": {
     "chatgpt": {
      "model": "GPT-5.6 Sol (xHigh)",
@@ -622,6 +626,7 @@
   "translation_lang": {
    "config": "text_style_control",
    "category": "korean",
+   "models": 291,
    "services": {
     "gemini": {
      "model": "Gemini 4 Argon (High)",
@@ -748,6 +753,7 @@
   "coding_debug": {
    "config": "text_style_control",
    "category": "coding",
+   "models": 424,
    "services": {
     "chatgpt": {
      "model": "GPT-6.3 Astra (Max)",
@@ -874,6 +880,7 @@
   "sql_data": {
    "config": "text_style_control",
    "category": "coding",
+   "models": 424,
    "services": {
     "chatgpt": {
      "model": "GPT-6.3 Astra (Max)",
@@ -1000,6 +1007,7 @@
   "image_design": {
    "config": "text_to_image",
    "category": "overall",
+   "models": 90,
    "services": {
     "chatgpt": {
      "model": "GPT-Image-2.5 Sunburst",
@@ -1106,6 +1114,7 @@
   "media_sns_content": {
    "config": "text_style_control",
    "category": "creative_writing",
+   "models": 427,
    "services": {
     "gemini": {
      "model": "Gemini 4 Carbon (High)",

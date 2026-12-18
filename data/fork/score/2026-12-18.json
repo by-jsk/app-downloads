@@ -1,0 +1,758 @@
+{
+ "format": 1,
+ "day": "2026-12-18",
+ "version": "FORK Score v2.3",
+ "sources": {
+  "appstore": "Apple App Store (KR), itunes.apple.com/lookup",
+  "arena": "Arena (lmarena.ai), huggingface.co/datasets/lmarena-ai/leaderboard-dataset, CC BY 4.0"
+ },
+ "domains": [
+  {
+   "id": "gov_public",
+   "M_c": 79.92,
+   "agents": [
+    {
+     "id": "modu_ai",
+     "service": "modu_gov",
+     "score": 74.36,
+     "rank": 1,
+     "was": 74.98,
+     "inputs": {
+      "yt": 92.22,
+      "comm": 86.8,
+      "perf": null,
+      "free": 100
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 510
+    },
+    {
+     "id": "pickle",
+     "service": "pickle",
+     "score": 56.77,
+     "rank": 2,
+     "was": 53.93,
+     "inputs": {
+      "yt": 96.36,
+      "comm": 64.11,
+      "perf": null,
+      "free": 90.4
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 210
+    }
+   ]
+  },
+  {
+   "id": "phone_booking",
+   "M_c": 84.69,
+   "agents": [
+    {
+     "id": "pickle",
+     "service": "pickle",
+     "score": 70.41,
+     "rank": 1,
+     "was": 70.59,
+     "inputs": {
+      "yt": 96.36,
+      "comm": 85.41,
+      "perf": null,
+      "free": 90.4
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 480
+    },
+    {
+     "id": "modu_ai_adot",
+     "service": "modu_call",
+     "score": 69.07,
+     "rank": 2,
+     "was": 67.96,
+     "inputs": {
+      "yt": 92.22,
+      "comm": 75.9,
+      "perf": null,
+      "free": 100
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 290
+    }
+   ]
+  },
+  {
+   "id": "travel_transport",
+   "M_c": 84.5,
+   "agents": [
+    {
+     "id": "modu_ai_ktx",
+     "service": "modu_kakao",
+     "score": 72.06,
+     "rank": 1,
+     "was": 71.97,
+     "inputs": {
+      "yt": 90.65,
+      "comm": 82.2,
+      "perf": null,
+      "free": 100
+     },
+     "from": {
+      "yt": "seed",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 320
+    },
+    {
+     "id": "meta_muse_travel",
+     "service": "muse",
+     "score": 69.9,
+     "rank": 2,
+     "was": 69.21,
+     "inputs": {
+      "yt": 94.35,
+      "comm": 82.14,
+      "perf": null,
+      "free": 96
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 260
+    },
+    {
+     "id": "pickle_travel",
+     "service": "pickle",
+     "score": 60.4,
+     "rank": 3,
+     "was": 58.13,
+     "inputs": {
+      "yt": 96.36,
+      "comm": 70.71,
+      "perf": null,
+      "free": 90.4
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 240
+    }
+   ]
+  },
+  {
+   "id": "shopping_sub",
+   "M_c": 84.87,
+   "agents": [
+    {
+     "id": "meta_muse_shop",
+     "service": "muse",
+     "score": 72.81,
+     "rank": 1,
+     "was": 72.53,
+     "inputs": {
+      "yt": 94.35,
+      "comm": 83.84,
+      "perf": null,
+      "free": 96
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 340
+    },
+    {
+     "id": "pickle_shop",
+     "service": "pickle",
+     "score": 62.63,
+     "rank": 2,
+     "was": 60.71,
+     "inputs": {
+      "yt": 96.36,
+      "comm": 74.3,
+      "perf": null,
+      "free": 90.4
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 310
+    }
+   ]
+  },
+  {
+   "id": "mail_calendar",
+   "M_c": 83.44,
+   "agents": [
+    {
+     "id": "meta_muse_cal",
+     "service": "muse",
+     "score": 73.04,
+     "rank": 1,
+     "was": 70.61,
+     "inputs": {
+      "yt": 94.35,
+      "comm": 81.74,
+      "perf": 99.05,
+      "free": 96
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 280
+    },
+    {
+     "id": "pickle_mail",
+     "service": "pickle",
+     "score": 65.53,
+     "rank": 2,
+     "was": 63.33,
+     "inputs": {
+      "yt": 96.36,
+      "comm": 77.26,
+      "perf": null,
+      "free": 90.4
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 230
+    },
+    {
+     "id": "claude_duet_mail",
+     "service": "duet",
+     "score": 65.29,
+     "rank": 2,
+     "was": 61.59,
+     "inputs": {
+      "yt": 95.43,
+      "comm": 86.05,
+      "perf": 99.29,
+      "free": 0
+     },
+     "from": {
+      "yt": "seed",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 290
+    }
+   ]
+  },
+  {
+   "id": "office_doc",
+   "M_c": 79.13,
+   "agents": [
+    {
+     "id": "claude_duet_doc",
+     "service": "duet",
+     "score": 66.2,
+     "rank": 1,
+     "was": 62.97,
+     "inputs": {
+      "yt": 97.66,
+      "comm": 87.99,
+      "perf": 100,
+      "free": 0
+     },
+     "from": {
+      "yt": "seed",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 320
+    },
+    {
+     "id": "modu_ai_doc",
+     "service": "modu_kt",
+     "score": 66.12,
+     "rank": 1,
+     "was": 69.17,
+     "inputs": {
+      "yt": 75.64,
+      "comm": 77.86,
+      "perf": null,
+      "free": 100
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 280
+    },
+    {
+     "id": "gemini_free_doc",
+     "service": "gemini",
+     "score": 65.6,
+     "rank": 1,
+     "was": 72.22,
+     "inputs": {
+      "yt": 94.01,
+      "comm": 83.31,
+      "perf": 64.58,
+      "free": 93.6
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 460
+    }
+   ]
+  },
+  {
+   "id": "deep_research",
+   "M_c": 67.11,
+   "agents": [
+    {
+     "id": "chatgpt_dots",
+     "service": "dots",
+     "score": 66.55,
+     "rank": 1,
+     "was": 64.78,
+     "inputs": {
+      "yt": 94.18,
+      "comm": 88.1,
+      "perf": 100,
+      "free": 0
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 410
+    },
+    {
+     "id": "perplexity_free",
+     "service": "perplexity",
+     "score": 49.38,
+     "rank": 2,
+     "was": 72.69,
+     "inputs": {
+      "yt": 95.26,
+      "comm": 84.59,
+      "perf": 13.33,
+      "free": 88
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 430
+    }
+   ]
+  },
+  {
+   "id": "translation_lang",
+   "M_c": 87.82,
+   "agents": [
+    {
+     "id": "gemini_free_tr",
+     "service": "gemini",
+     "score": 74.64,
+     "rank": 1,
+     "was": 71.92,
+     "inputs": {
+      "yt": 94.01,
+      "comm": 82.74,
+      "perf": 100,
+      "free": 93.6
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 380
+    },
+    {
+     "id": "deepl_free",
+     "service": "deepl",
+     "score": 71.49,
+     "rank": 2,
+     "was": 71.9,
+     "inputs": {
+      "yt": 89.44,
+      "comm": 85.22,
+      "perf": null,
+      "free": 88
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 490
+    }
+   ]
+  },
+  {
+   "id": "coding_debug",
+   "M_c": 87.04,
+   "agents": [
+    {
+     "id": "gemini_cli_free",
+     "service": "gemini_cli",
+     "score": 75.52,
+     "rank": 1,
+     "was": 74.22,
+     "inputs": {
+      "yt": 94.39,
+      "comm": 85.66,
+      "perf": 99.76,
+      "free": 96.8
+     },
+     "from": {
+      "yt": "seed",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 420
+    },
+    {
+     "id": "copilot_free",
+     "service": "copilot",
+     "score": 67.76,
+     "rank": 2,
+     "was": 66.75,
+     "inputs": {
+      "yt": 94.6,
+      "comm": 82.22,
+      "perf": null,
+      "free": 80.6
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 480
+    }
+   ]
+  },
+  {
+   "id": "sql_data",
+   "M_c": 88.35,
+   "agents": [
+    {
+     "id": "gemini_free_sql",
+     "service": "gemini",
+     "score": 74.17,
+     "rank": 1,
+     "was": 72.08,
+     "inputs": {
+      "yt": 94.01,
+      "comm": 83.55,
+      "perf": 99.76,
+      "free": 93.6
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 310
+    },
+    {
+     "id": "chatgpt_free_sql",
+     "service": "chatgpt",
+     "score": 71.69,
+     "rank": 2,
+     "was": 69.34,
+     "inputs": {
+      "yt": 94.18,
+      "comm": 83.95,
+      "perf": 100,
+      "free": 80.4
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 450
+    }
+   ]
+  },
+  {
+   "id": "image_design",
+   "M_c": 80.77,
+   "agents": [
+    {
+     "id": "nano_banana_free",
+     "service": "nano",
+     "score": 73.8,
+     "rank": 1,
+     "was": 73.79,
+     "inputs": {
+      "yt": 94.01,
+      "comm": 85.73,
+      "perf": 92.22,
+      "free": 85.6
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 370
+    },
+    {
+     "id": "ideogram_free",
+     "service": "ideogram",
+     "score": 60.43,
+     "rank": 2,
+     "was": 66.37,
+     "inputs": {
+      "yt": 77.11,
+      "comm": 81.57,
+      "perf": 71.11,
+      "free": 82.4
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 280
+    }
+   ]
+  },
+  {
+   "id": "media_sns_content",
+   "M_c": 88.33,
+   "agents": [
+    {
+     "id": "meta_muse_sns",
+     "service": "muse",
+     "score": 74.06,
+     "rank": 1,
+     "was": 71.96,
+     "inputs": {
+      "yt": 94.35,
+      "comm": 82.8,
+      "perf": 96.96,
+      "free": 96
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "arena",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 310
+    },
+    {
+     "id": "suno_free",
+     "service": "suno",
+     "score": 69.71,
+     "rank": 2,
+     "was": 68.56,
+     "inputs": {
+      "yt": 96.42,
+      "comm": 83.97,
+      "perf": null,
+      "free": 80.8
+     },
+     "from": {
+      "yt": "appstore",
+      "comm": "seed",
+      "perf": "none",
+      "free": "seed"
+     },
+     "user": {
+      "ok": 0,
+      "bad": 0,
+      "n": 0
+     },
+     "sample": 340
+    }
+   ]
+  }
+ ]
+}

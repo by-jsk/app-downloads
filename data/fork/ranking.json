@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "FORK Score v2.2",
- "updated": "2026-12-16",
+ "version": "FORK Score v2.3",
+ "updated": "2026-12-18",
  "simulated": true,
  "domains": [
   {
@@ -11,17 +11,17 @@
      "id": "modu_ai",
      "service": "modu_gov",
      "name": "모두의 AI (에이닷올·톡톡박사·이음큐브)",
-     "score": 74.98,
+     "score": 74.36,
      "sample": 510,
-     "sigma": 4.82
+     "sigma": 2.7
     },
     {
      "id": "pickle",
      "service": "pickle",
      "name": "피클 (Pickle)",
-     "score": 53.93,
+     "score": 56.77,
      "sample": 210,
-     "sigma": 6.96
+     "sigma": 16.08
     }
    ]
   },
@@ -32,17 +32,17 @@
      "id": "pickle",
      "service": "pickle",
      "name": "피클 (Pickle)",
-     "score": 70.59,
+     "score": 70.41,
      "sample": 480,
-     "sigma": 6.13
+     "sigma": 5.46
     },
     {
      "id": "modu_ai_adot",
      "service": "modu_call",
      "name": "모두의 AI (SKT 에이닷올 통화 대행)",
-     "score": 67.96,
+     "score": 69.07,
      "sample": 290,
-     "sigma": 4.96
+     "sigma": 8.14
     }
    ]
   },
@@ -53,7 +53,7 @@
      "id": "modu_ai_ktx",
      "service": "modu_kakao",
      "name": "모두의 AI (카카오 톡톡박사 KTX 연계)",
-     "score": 71.97,
+     "score": 72.06,
      "sample": 320,
      "sigma": 4.21
     },
@@ -61,17 +61,17 @@
      "id": "meta_muse_travel",
      "service": "muse",
      "name": "메타 뮤즈 (마이리얼트립·해외여행 제휴)",
-     "score": 69.21,
+     "score": 69.9,
      "sample": 260,
-     "sigma": 4.44
+     "sigma": 6.09
     },
     {
      "id": "pickle_travel",
      "service": "pickle",
      "name": "피클 (Pickle)",
-     "score": 58.13,
+     "score": 60.4,
      "sample": 240,
-     "sigma": 6.17
+     "sigma": 12.79
     }
    ]
   },
@@ -82,17 +82,17 @@
      "id": "meta_muse_shop",
      "service": "muse",
      "name": "메타 뮤즈 (무신사·G마켓·11번가 제휴)",
-     "score": 72.53,
+     "score": 72.81,
      "sample": 340,
-     "sigma": 4.88
+     "sigma": 5.24
     },
     {
      "id": "pickle_shop",
      "service": "pickle",
      "name": "피클 (최저가·구독 해지 대행)",
-     "score": 60.71,
+     "score": 62.63,
      "sample": 310,
-     "sigma": 6.52
+     "sigma": 11
     }
    ]
   },
@@ -103,25 +103,25 @@
      "id": "meta_muse_cal",
      "service": "muse",
      "name": "메타 뮤즈 (능동 알림·일정 정리)",
-     "score": 70.61,
+     "score": 73.04,
      "sample": 280,
-     "sigma": 4.68
+     "sigma": 7.12
     },
     {
      "id": "pickle_mail",
      "service": "pickle",
      "name": "피클 (영수증·광고 메일 정리)",
-     "score": 63.33,
+     "score": 65.53,
      "sample": 230,
-     "sigma": 4.39
+     "sigma": 9.52
     },
     {
      "id": "claude_duet_mail",
      "service": "duet",
      "name": "클로드 듀엣 (오피스 메일·슬랙 비서)",
-     "score": 61.59,
+     "score": 65.29,
      "sample": 290,
-     "sigma": 4.68
+     "sigma": 5.41
     }
    ]
   },
@@ -129,28 +129,28 @@
    "id": "office_doc",
    "agents": [
     {
-     "id": "gemini_free_doc",
-     "service": "gemini",
-     "name": "Gemini 무료 티어 (긴 문서·구글 독스)",
-     "score": 72.22,
-     "sample": 460,
-     "sigma": 4.2
+     "id": "claude_duet_doc",
+     "service": "duet",
+     "name": "클로드 듀엣 (Claude Duet)",
+     "score": 66.2,
+     "sample": 320,
+     "sigma": 5.11
     },
     {
      "id": "modu_ai_doc",
      "service": "modu_kt",
      "name": "모두의 AI (KT 이음큐브 문서·행정)",
-     "score": 69.17,
+     "score": 66.12,
      "sample": 280,
-     "sigma": 4.26
+     "sigma": 1.11
     },
     {
-     "id": "claude_duet_doc",
-     "service": "duet",
-     "name": "클로드 듀엣 (Claude Duet)",
-     "score": 62.97,
-     "sample": 320,
-     "sigma": 4.82
+     "id": "gemini_free_doc",
+     "service": "gemini",
+     "name": "Gemini 무료 티어 (긴 문서·구글 독스)",
+     "score": 65.6,
+     "sample": 460,
+     "sigma": 11.87
     }
    ]
   },
@@ -158,20 +158,20 @@
    "id": "deep_research",
    "agents": [
     {
-     "id": "perplexity_free",
-     "service": "perplexity",
-     "name": "Perplexity 무료 티어 (출처 기반 검색)",
-     "score": 72.69,
-     "sample": 430,
-     "sigma": 4.25
-    },
-    {
      "id": "chatgpt_dots",
      "service": "dots",
      "name": "챗GPT 닷츠 (ChatGPT dots)",
-     "score": 64.78,
+     "score": 66.55,
      "sample": 410,
-     "sigma": 5.08
+     "sigma": 4.64
+    },
+    {
+     "id": "perplexity_free",
+     "service": "perplexity",
+     "name": "Perplexity 무료 티어 (출처 기반 검색)",
+     "score": 49.38,
+     "sample": 430,
+     "sigma": 34.79
     }
    ]
   },
@@ -182,17 +182,17 @@
      "id": "gemini_free_tr",
      "service": "gemini",
      "name": "Gemini 무료 티어 (맥락·뉘앙스 번역)",
-     "score": 71.92,
+     "score": 74.64,
      "sample": 380,
-     "sigma": 3.5
+     "sigma": 6.92
     },
     {
      "id": "deepl_free",
      "service": "deepl",
      "name": "DeepL 무료 티어",
-     "score": 71.9,
+     "score": 71.49,
      "sample": 490,
-     "sigma": 3.13
+     "sigma": 2.1
     }
    ]
   },
@@ -203,17 +203,17 @@
      "id": "gemini_cli_free",
      "service": "gemini_cli",
      "name": "Gemini CLI / Code Assist 무료 티어",
-     "score": 74.22,
+     "score": 75.52,
      "sample": 420,
-     "sigma": 4.35
+     "sigma": 5.61
     },
     {
      "id": "copilot_free",
      "service": "copilot",
      "name": "GitHub Copilot Free",
-     "score": 66.75,
+     "score": 67.76,
      "sample": 480,
-     "sigma": 3.56
+     "sigma": 6.17
     }
    ]
   },
@@ -224,17 +224,17 @@
      "id": "gemini_free_sql",
      "service": "gemini",
      "name": "Gemini 무료 티어 (장문 스키마·SQL 분석)",
-     "score": 72.08,
+     "score": 74.17,
      "sample": 310,
-     "sigma": 3.78
+     "sigma": 6.49
     },
     {
      "id": "chatgpt_free_sql",
      "service": "chatgpt",
      "name": "ChatGPT 무료 티어 (SQL 작성·튜닝)",
-     "score": 69.34,
+     "score": 71.69,
      "sample": 450,
-     "sigma": 3.71
+     "sigma": 6.41
     }
    ]
   },
@@ -245,17 +245,17 @@
      "id": "nano_banana_free",
      "service": "nano",
      "name": "Gemini / Nano Banana 이미지 생성 (무료 티어)",
-     "score": 73.79,
+     "score": 73.8,
      "sample": 370,
-     "sigma": 4.76
+     "sigma": 3.62
     },
     {
      "id": "ideogram_free",
      "service": "ideogram",
      "name": "Ideogram / Leonardo 무료 크레딧",
-     "score": 66.37,
+     "score": 60.43,
      "sample": 280,
-     "sigma": 3.76
+     "sigma": 4.07
     }
    ]
   },
@@ -266,17 +266,17 @@
      "id": "meta_muse_sns",
      "service": "muse",
      "name": "메타 뮤즈 (인스타·스레드 콘텐츠 연동)",
-     "score": 71.96,
+     "score": 74.06,
      "sample": 310,
-     "sigma": 4.27
+     "sigma": 6.05
     },
     {
      "id": "suno_free",
      "service": "suno",
      "name": "Suno / ElevenLabs 무료 크레딧 (음성·BGM)",
-     "score": 68.56,
+     "score": 69.71,
      "sample": 340,
-     "sigma": 4
+     "sigma": 6.21
     }
    ]
   }
