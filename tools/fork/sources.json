@@ -1,5 +1,5 @@
 {
- "note": "FORK 외부 입력값 출처 (fork-android 기획서 5장 2) 입력값 출처 v2.3). 앱스토어는 한국 스토어 앱 번호, Arena는 회사(organization) 이름과 분야별 (config, category).",
+ "note": "Microsoft Copilot은 OpenAI 모델을 쓰므로 Arena의 microsoft(Phi 등)에 연결하지 않음. FORK 외부 입력값 출처 (fork-android 기획서 5장 2) 입력값 출처 v2.3). 앱스토어는 한국 스토어 앱 번호, Arena는 회사(organization) 이름과 분야별 (config, category).",
  "appstore": {
   "chatgpt": 6448311069, "dots": 6448311069, "gemini": 6477489729, "nano": 6477489729, "claude": 6473753684, "duet": 6803276000,
   "perplexity": 1668000334, "deepl": 1552407475, "ms_copilot": 541164041, "copilot": 1477376905, "grok": 6670324846,
@@ -8,7 +8,7 @@
  },
  "arena_org": {
   "openai": ["chatgpt", "dots"], "google": ["gemini", "google_ai", "gemini_cli", "nano"], "anthropic": ["claude", "duet"],
-  "meta": ["muse"], "xai": ["grok"], "deepseek": ["deepseek"], "zai": ["zai"], "microsoft": ["ms_copilot"],
+  "meta": ["muse"], "xai": ["grok"], "deepseek": ["deepseek"], "zai": ["zai"],
   "perplexity": ["perplexity"], "ideogram": ["ideogram"]
  },
  "arena_domain": {
