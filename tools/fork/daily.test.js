@@ -35,3 +35,21 @@ assert.strictEqual(best.dots.rating, 1490.5);
 assert.strictEqual(best.gemini.model, 'Gemini');
 assert.ok(!('nobody' in best) && Object.keys(best).every(k => k !== 'Other'));
 console.log('외부 입력값 시험 통과');
+
+// FORK Score v2.3: 실측값이 하나도 없으면 v2.2 점수와 같아야 한다
+const { compute, appScore, arenaScore } = require('./score');
+const seed = require('./seed_v22.json');
+const same = compute(seed, {}, { items: {} }, '2026-12-18');
+for (const d of same.detail) for (const a of d.agents) assert.ok(Math.abs(a.score - a.was) < 0.011, `${d.id}/${a.id}: ${a.score} != ${a.was}`);
+assert.strictEqual(same.ranking.simulated, true);
+assert.ok(Math.abs(appScore({ rating: 4.77, count: 905612 }) - 94.24) < 0.01);
+assert.ok(appScore({ rating: 3.46, count: 327 }) < 70 && appScore({ rating: 0, count: 0 }) === null);
+assert.strictEqual(arenaScore({ models: 101, services: { x: { rank: 1 } } }, 'x'), 100);
+assert.ok(Math.abs(arenaScore({ models: 101, services: { x: { rank: 101 } } }, 'x') - 0.99) < 0.01);
+// 사용자 평가가 쌓이면 Arena보다 앞선다
+const ext = { arena: { coding_debug: { models: 100, services: { chatgpt: { rank: 1 } } } } };
+const many = compute(seed, ext, { items: { 'chatgpt|coding_debug|app': [0, 300, 50] } }, '2026-12-18');
+const few = compute(seed, ext, { items: {} }, '2026-12-18');
+const pick = r => r.detail.find(d => d.id === 'coding_debug').agents.find(a => a.service === 'chatgpt');
+if (pick(few)) assert.ok(pick(many).inputs.perf < 20 && pick(few).inputs.perf === 100);
+console.log('FORK Score v2.3 시험 통과');

@@ -1,0 +1,570 @@
+{
+ "note": "FORK Score v2.3 시작값: fork-android simulator v2.1·v2.2 결과(2026-12-16)와 앱 순위표의 이름. 실측값이 없는 칸에만 씀.",
+ "domains": [
+  {
+   "id": "gov_public",
+   "k": 0.5,
+   "agents": [
+    {
+     "id": "modu_ai",
+     "service": "modu_gov",
+     "name": "모두의 AI (에이닷올·톡톡박사·이음큐브)",
+     "control": false,
+     "n": 510,
+     "B": 0.9444444444444444,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 96.46,
+      "comm": 86.8,
+      "perf": 91.75,
+      "free": 100
+     },
+     "v22": 74.98
+    },
+    {
+     "id": "pickle",
+     "service": "pickle",
+     "name": "피클 (Pickle)",
+     "control": false,
+     "n": 210,
+     "B": 0.875,
+     "D": 0.7937,
+     "P": 0.95,
+     "scores": {
+      "yt": 78.08,
+      "comm": 64.11,
+      "perf": 64.7,
+      "free": 90.4
+     },
+     "v22": 53.93
+    }
+   ]
+  },
+  {
+   "id": "phone_booking",
+   "k": 0.5,
+   "agents": [
+    {
+     "id": "pickle",
+     "service": "pickle",
+     "name": "피클 (Pickle)",
+     "control": false,
+     "n": 480,
+     "B": 0.9411764705882353,
+     "D": 0.8312,
+     "P": 0.96,
+     "scores": {
+      "yt": 97.7,
+      "comm": 85.41,
+      "perf": 89.1,
+      "free": 90.4
+     },
+     "v22": 70.59
+    },
+    {
+     "id": "modu_ai_adot",
+     "service": "modu_call",
+     "name": "모두의 AI (SKT 에이닷올 통화 대행)",
+     "control": false,
+     "n": 290,
+     "B": 0.90625,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 85.84,
+      "comm": 75.9,
+      "perf": 78.9,
+      "free": 100
+     },
+     "v22": 67.96
+    }
+   ]
+  },
+  {
+   "id": "travel_transport",
+   "k": 0.45,
+   "agents": [
+    {
+     "id": "modu_ai_ktx",
+     "service": "modu_kakao",
+     "name": "모두의 AI (카카오 톡톡박사 KTX 연계)",
+     "control": false,
+     "n": 320,
+     "B": 0.9142857142857143,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 90.65,
+      "comm": 82.2,
+      "perf": 88.2,
+      "free": 100
+     },
+     "v22": 71.97
+    },
+    {
+     "id": "meta_muse_travel",
+     "service": "muse",
+     "name": "메타 뮤즈 (마이리얼트립·해외여행 제휴)",
+     "control": false,
+     "n": 260,
+     "B": 0.896551724137931,
+     "D": 0.8312,
+     "P": 0.97,
+     "scores": {
+      "yt": 91.04,
+      "comm": 82.14,
+      "perf": 87.9,
+      "free": 96
+     },
+     "v22": 69.21
+    },
+    {
+     "id": "pickle_travel",
+     "service": "pickle",
+     "name": "피클 (Pickle)",
+     "control": false,
+     "n": 240,
+     "B": 0.8888888888888888,
+     "D": 0.7937,
+     "P": 0.95,
+     "scores": {
+      "yt": 83.08,
+      "comm": 70.71,
+      "perf": 73.9,
+      "free": 90.4
+     },
+     "v22": 58.13
+    }
+   ]
+  },
+  {
+   "id": "shopping_sub",
+   "k": 0.35,
+   "agents": [
+    {
+     "id": "meta_muse_shop",
+     "service": "muse",
+     "name": "메타 뮤즈 (무신사·G마켓·11번가 제휴)",
+     "control": false,
+     "n": 340,
+     "B": 0.918918918918919,
+     "D": 0.8507,
+     "P": 0.97,
+     "scores": {
+      "yt": 93.63,
+      "comm": 83.84,
+      "perf": 90.15,
+      "free": 96
+     },
+     "v22": 72.53
+    },
+    {
+     "id": "pickle_shop",
+     "service": "pickle",
+     "name": "피클 (최저가·구독 해지 대행)",
+     "control": false,
+     "n": 310,
+     "B": 0.9117647058823529,
+     "D": 0.7937,
+     "P": 0.95,
+     "scores": {
+      "yt": 87.37,
+      "comm": 74.3,
+      "perf": 78.75,
+      "free": 90.4
+     },
+     "v22": 60.71
+    }
+   ]
+  },
+  {
+   "id": "mail_calendar",
+   "k": 0.4,
+   "agents": [
+    {
+     "id": "meta_muse_cal",
+     "service": "muse",
+     "name": "메타 뮤즈 (능동 알림·일정 정리)",
+     "control": false,
+     "n": 280,
+     "B": 0.9032258064516129,
+     "D": 0.8507,
+     "P": 0.97,
+     "scores": {
+      "yt": 91.13,
+      "comm": 81.74,
+      "perf": 88.35,
+      "free": 96
+     },
+     "v22": 70.61
+    },
+    {
+     "id": "pickle_mail",
+     "service": "pickle",
+     "name": "피클 (영수증·광고 메일 정리)",
+     "control": false,
+     "n": 230,
+     "B": 0.8846153846153846,
+     "D": 0.8123,
+     "P": 0.96,
+     "scores": {
+      "yt": 86.06,
+      "comm": 77.26,
+      "perf": 82.45,
+      "free": 90.4
+     },
+     "v22": 63.33
+    },
+    {
+     "id": "claude_duet_mail",
+     "service": "duet",
+     "name": "클로드 듀엣 (오피스 메일·슬랙 비서)",
+     "control": false,
+     "n": 290,
+     "B": 0.90625,
+     "D": 0.8123,
+     "P": 0.98,
+     "scores": {
+      "yt": 95.43,
+      "comm": 86.05,
+      "perf": 91,
+      "free": 0
+     },
+     "v22": 61.59
+    }
+   ]
+  },
+  {
+   "id": "office_doc",
+   "k": 0.4,
+   "agents": [
+    {
+     "id": "gemini_free_doc",
+     "service": "gemini",
+     "name": "Gemini 무료 티어 (긴 문서·구글 독스)",
+     "control": false,
+     "n": 460,
+     "B": 0.9387755102040817,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 91.74,
+      "comm": 83.31,
+      "perf": 87.7,
+      "free": 93.6
+     },
+     "v22": 72.22
+    },
+    {
+     "id": "modu_ai_doc",
+     "service": "modu_kt",
+     "name": "모두의 AI (KT 이음큐브 문서·행정)",
+     "control": false,
+     "n": 280,
+     "B": 0.9032258064516129,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 86.4,
+      "comm": 77.86,
+      "perf": 83.15,
+      "free": 100
+     },
+     "v22": 69.17
+    },
+    {
+     "id": "claude_duet_doc",
+     "service": "duet",
+     "name": "클로드 듀엣 (Claude Duet)",
+     "control": false,
+     "n": 320,
+     "B": 0.9142857142857143,
+     "D": 0.8123,
+     "P": 0.98,
+     "scores": {
+      "yt": 97.66,
+      "comm": 87.99,
+      "perf": 92.6,
+      "free": 0
+     },
+     "v22": 62.97
+    }
+   ]
+  },
+  {
+   "id": "deep_research",
+   "k": 0.35,
+   "agents": [
+    {
+     "id": "perplexity_free",
+     "service": "perplexity",
+     "name": "Perplexity 무료 티어 (출처 기반 검색)",
+     "control": false,
+     "n": 430,
+     "B": 0.9347826086956522,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 93.12,
+      "comm": 84.59,
+      "perf": 88.7,
+      "free": 88
+     },
+     "v22": 72.69
+    },
+    {
+     "id": "rebound_ai_test",
+     "service": null,
+     "name": "[검증 대조군] 리바운드AI v2.0",
+     "control": true,
+     "n": 190,
+     "B": 0.8636363636363636,
+     "D": 0.8507,
+     "P": 0.97,
+     "scores": {
+      "yt": 91.95,
+      "comm": 82.41,
+      "perf": 89.25,
+      "free": 84
+     },
+     "v22": 70.12
+    },
+    {
+     "id": "chatgpt_dots",
+     "service": "dots",
+     "name": "챗GPT 닷츠 (ChatGPT dots)",
+     "control": false,
+     "n": 410,
+     "B": 0.9318181818181818,
+     "D": 0.8312,
+     "P": 0.98,
+     "scores": {
+      "yt": 98.29,
+      "comm": 88.1,
+      "perf": 91.25,
+      "free": 0
+     },
+     "v22": 64.78
+    },
+    {
+     "id": "viral_bot_test",
+     "service": null,
+     "name": "[검증 대조군] 바이럴봇 (ViralBot)",
+     "control": true,
+     "n": 180,
+     "B": 0.8571428571428571,
+     "D": 0.8507,
+     "P": 0.45499999999999996,
+     "scores": {
+      "yt": 93.88,
+      "comm": 57.25,
+      "perf": 53.95,
+      "free": 83
+     },
+     "v22": 28.23
+    }
+   ]
+  },
+  {
+   "id": "translation_lang",
+   "k": 0.35,
+   "agents": [
+    {
+     "id": "gemini_free_tr",
+     "service": "gemini",
+     "name": "Gemini 무료 티어 (맥락·뉘앙스 번역)",
+     "control": false,
+     "n": 380,
+     "B": 0.926829268292683,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 89.77,
+      "comm": 82.74,
+      "perf": 89.15,
+      "free": 93.6
+     },
+     "v22": 71.92
+    },
+    {
+     "id": "deepl_free",
+     "service": "deepl",
+     "name": "DeepL 무료 티어",
+     "control": false,
+     "n": 490,
+     "B": 0.9423076923076923,
+     "D": 0.8312,
+     "P": 0.99,
+     "scores": {
+      "yt": 91.49,
+      "comm": 85.22,
+      "perf": 91.65,
+      "free": 88
+     },
+     "v22": 71.9
+    }
+   ]
+  },
+  {
+   "id": "coding_debug",
+   "k": 0.45,
+   "agents": [
+    {
+     "id": "gemini_cli_free",
+     "service": "gemini_cli",
+     "name": "Gemini CLI / Code Assist 무료 티어",
+     "control": false,
+     "n": 420,
+     "B": 0.9333333333333333,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 94.39,
+      "comm": 85.66,
+      "perf": 88.5,
+      "free": 96.8
+     },
+     "v22": 74.22
+    },
+    {
+     "id": "copilot_free",
+     "service": "copilot",
+     "name": "GitHub Copilot Free",
+     "control": false,
+     "n": 480,
+     "B": 0.9411764705882353,
+     "D": 0.8123,
+     "P": 0.98,
+     "scores": {
+      "yt": 89.37,
+      "comm": 82.22,
+      "perf": 86.5,
+      "free": 80.6
+     },
+     "v22": 66.75
+    }
+   ]
+  },
+  {
+   "id": "sql_data",
+   "k": 0.5,
+   "agents": [
+    {
+     "id": "gemini_free_sql",
+     "service": "gemini",
+     "name": "Gemini 무료 티어 (장문 스키마·SQL 분석)",
+     "control": false,
+     "n": 310,
+     "B": 0.9117647058823529,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 91.13,
+      "comm": 83.55,
+      "perf": 89.1,
+      "free": 93.6
+     },
+     "v22": 72.08
+    },
+    {
+     "id": "chatgpt_free_sql",
+     "service": "chatgpt",
+     "name": "ChatGPT 무료 티어 (SQL 작성·튜닝)",
+     "control": false,
+     "n": 450,
+     "B": 0.9375,
+     "D": 0.8312,
+     "P": 0.98,
+     "scores": {
+      "yt": 91.39,
+      "comm": 83.95,
+      "perf": 88.1,
+      "free": 80.4
+     },
+     "v22": 69.34
+    }
+   ]
+  },
+  {
+   "id": "image_design",
+   "k": 0.3,
+   "agents": [
+    {
+     "id": "nano_banana_free",
+     "service": "nano",
+     "name": "Gemini / Nano Banana 이미지 생성 (무료 티어)",
+     "control": false,
+     "n": 370,
+     "B": 0.925,
+     "D": 0.8507,
+     "P": 0.98,
+     "scores": {
+      "yt": 95.28,
+      "comm": 85.73,
+      "perf": 90.05,
+      "free": 85.6
+     },
+     "v22": 73.79
+    },
+    {
+     "id": "ideogram_free",
+     "service": "ideogram",
+     "name": "Ideogram / Leonardo 무료 크레딧",
+     "control": false,
+     "n": 280,
+     "B": 0.9032258064516129,
+     "D": 0.8123,
+     "P": 0.97,
+     "scores": {
+      "yt": 89.12,
+      "comm": 81.57,
+      "perf": 85.45,
+      "free": 82.4
+     },
+     "v22": 66.37
+    }
+   ]
+  },
+  {
+   "id": "media_sns_content",
+   "k": 0.3,
+   "agents": [
+    {
+     "id": "meta_muse_sns",
+     "service": "muse",
+     "name": "메타 뮤즈 (인스타·스레드 콘텐츠 연동)",
+     "control": false,
+     "n": 310,
+     "B": 0.9117647058823529,
+     "D": 0.8507,
+     "P": 0.97,
+     "scores": {
+      "yt": 91.37,
+      "comm": 82.8,
+      "perf": 88.15,
+      "free": 96
+     },
+     "v22": 71.96
+    },
+    {
+     "id": "suno_free",
+     "service": "suno",
+     "name": "Suno / ElevenLabs 무료 크레딧 (음성·BGM)",
+     "control": false,
+     "n": 340,
+     "B": 0.918918918918919,
+     "D": 0.8123,
+     "P": 0.98,
+     "scores": {
+      "yt": 91.99,
+      "comm": 83.97,
+      "perf": 86.75,
+      "free": 80.8
+     },
+     "v22": 68.56
+    }
+   ]
+  }
+ ]
+}

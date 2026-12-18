@@ -34,10 +34,13 @@ jobs:
       - name: 외부 입력값 모으기 (앱스토어 평점, Arena 순위)
         if: ${{ !cancelled() }}
         run: node tools/fork/external.js
+      - name: FORK Score v2.3 계산 (앱이 받는 순위 파일)
+        if: ${{ !cancelled() }}
+        run: node tools/fork/score.js
       - name: 올리기
         if: always()
         run: |
           git add -A data/fork
           if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
-          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "[$(TZ=Asia/Seoul date +%Y%m%d) by jsk] FORK 평가·외부 입력값 매일 수집"
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "[$(TZ=Asia/Seoul date +%Y%m%d) by jsk] FORK 평가·외부 입력값 매일 수집, 순위 다시 계산"
           git push

@@ -69,8 +69,8 @@ async function arena() {
   for (const [domain, [config, category]] of Object.entries(src.arena_domain)) {
     const key = config + '/' + category;
     try {
-      cache[key] = cache[key] || bestByService(await arenaRows(config, category));
-      out[domain] = { config, category, services: cache[key] };
+      if (!cache[key]) { const rows = await arenaRows(config, category); cache[key] = { models: rows.length, services: bestByService(rows) }; }
+      out[domain] = { config, category, ...cache[key] };
     } catch (e) {
       out[domain] = { config, category, error: String(e.message).slice(0, 200) };
     }
