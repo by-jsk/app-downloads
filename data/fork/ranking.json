@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": "FORK Score v2.3",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "simulated": true,
  "domains": [
   {
@@ -266,9 +266,9 @@
      "id": "meta_muse_sns",
      "service": "muse",
      "name": "메타 뮤즈 (인스타·스레드 콘텐츠 연동)",
-     "score": 74.08,
+     "score": 74.05,
      "sample": 310,
-     "sigma": 6.07
+     "sigma": 6.01
     },
     {
      "id": "suno_free",
