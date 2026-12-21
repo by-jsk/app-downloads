@@ -42,8 +42,10 @@
 <!-- [20261218 by jsk] 익명 평가 보내기(설정에서 켬, 처음에는 꺼짐)를 넣은 FORK v0.9.1로 다운로드 링크를 바꿈. -->
 <!-- [20261218 by jsk] 실제 자료로 매일 다시 계산하는 순위(FORK Score v2.3)와 출처 표시를 넣은 FORK v0.9.2로 다운로드 링크를 바꿈. -->
 <!-- [20261220] 제타의 기기 학습과 끄기 설정을 포함한 FORK v0.92Z 시험판으로 바꿈. -->
+<!-- [20261221 by jsk] 전수 검증 완료된 수능 한국사 60일·수능 영어 120일·반복학습·요일 알람·캐릭터를 담은 하루 10분 내신 퀘스트 v0.1.0 APK를 추가함. -->
 | 앱 | 버전 | 설치 파일 |
 | --- | --- | --- |
+| 하루 10분 내신 퀘스트 · TenMin Quest (한국사 60일·수능 영어 120일) | v0.1.0 | [APK 다운로드](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/TenMinQuest-v0.1.0.apk) |
 | FORK · 포크 (AI 나눠 맡기기) | v0.92Z (시험판) | [APK 다운로드](https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/FORK-v0.92Z.apk) · [사진 사용법](docs/fork/README.md) |
 | 우리집 큰버튼 | v0.1.0 (갤럭시 시험판) | [APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/easy-family-v0.1.0/EasyFamilyPhone-v0.1.0.apk) · [부모님용 사진 사용법](docs/easy-family/README.md) |
 | 메시에 별애별곡 · Conquer Messier | v1.9.6 | [APK 다운로드](https://github.com/by-jsk/app-downloads/releases/download/messier-sky-v1.9.6/MessierSky-v1.9.6.apk) · [사진 사용법](docs/messier-sky/README.md) |

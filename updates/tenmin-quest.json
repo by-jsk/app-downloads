@@ -1,0 +1,15 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "apk": "https://raw.githubusercontent.com/by-jsk/app-downloads/main/apk/TenMinQuest-v0.1.0.apk",
+  "sha256": "cc9188400e727bbee4ad9e6bf43472d799bbfd15e1e7e16e8f01c23917ae470c",
+  "notes": "하루 10분 내신 퀘스트 첫 정식 배포판이야. 전수 검증 완료된 수능 한국사 60일(180문항)과 수능 영어 120일(360문항), 에빙하우스 자동 반복학습·무한 5문제 셔플, 요일별 원탭 스케줄러·알람, 빨간색 폭발 경고, 성장형 캐릭터 3종을 담았어.",
+  "notesByLanguage": {
+    "ko": "하루 10분 내신 퀘스트 첫 정식 배포판이야. 전수 검증 완료된 수능 한국사 60일(180문항)과 수능 영어 120일(360문항), 에빙하우스 자동 반복학습·무한 5문제 셔플, 요일별 원탭 스케줄러·알람, 빨간색 폭발 경고, 성장형 캐릭터 3종을 담았어.",
+    "en": "First release of 10Min Study Quest with fully verified 60-day Korean History (180Q) and 120-day CSAT English (360Q), spaced repetition review, endless 5Q shuffle, weekday alarms, overdue bomb alerts, and 3 cute evolving companions.",
+    "ja": "1日10分勉強クエスト初版。検証済み韓国史60日(180問)と受験英語120日(360問)、自動反復復習、曜日別アラーム、赤い爆弾警告、成長キャラ3種を収録。",
+    "zh": "每日10分钟学习任务首个版本：包含完整校验的韩国史60天(180题)与高考英语120天(360题)、间隔重复复习、星期提醒、红色炸弹警告与3种成长角色。",
+    "es": "Primera versión de Misión 10Min Estudio con Historia de Corea (60 días, 180P), Inglés (120 días, 360P), repaso espaciado, alarmas semanales, alertas de bomba y 3 mascotas.",
+    "ru": "Первый выпуск Квест 10 минут: проверенные курсы по истории Кореи (60 дней, 180 вопр.) и английскому (120 дней, 360 вопр.), интервальное повторение, будильники, красные бомбы и 3 питомца."
+  }
+}
