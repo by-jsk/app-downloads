@@ -1,0 +1,1242 @@
+{
+ "format": 1,
+ "day": "2026-12-23",
+ "sources": {
+  "appstore": "Apple App Store (KR), itunes.apple.com/lookup",
+  "arena": "Arena (lmarena.ai), huggingface.co/datasets/lmarena-ai/leaderboard-dataset, CC BY 4.0"
+ },
+ "appstore": {
+  "chatgpt": {
+   "id": 6448311069,
+   "rating": 4.76743,
+   "count": 913394,
+   "ratingNow": 4.76743,
+   "countNow": 913394
+  },
+  "dots": {
+   "id": 6448311069,
+   "rating": 4.76743,
+   "count": 913394,
+   "ratingNow": 4.76743,
+   "countNow": 913394
+  },
+  "gemini": {
+   "id": 6477489729,
+   "rating": 4.76196,
+   "count": 455252,
+   "ratingNow": 4.76196,
+   "countNow": 455252
+  },
+  "nano": {
+   "id": 6477489729,
+   "rating": 4.76196,
+   "count": 455252,
+   "ratingNow": 4.76196,
+   "countNow": 455252
+  },
+  "claude": {
+   "id": 6473753684,
+   "rating": 4.73902,
+   "count": 36221,
+   "ratingNow": 4.73902,
+   "countNow": 36221
+  },
+  "duet": {
+   "id": 6803276000,
+   "rating": 4.83003,
+   "count": 353,
+   "ratingNow": 4.83003,
+   "countNow": 353
+  },
+  "perplexity": {
+   "id": 1668000334,
+   "rating": 4.81472,
+   "count": 94173,
+   "ratingNow": 4.81472,
+   "countNow": 94173
+  },
+  "deepl": {
+   "id": 1552407475,
+   "rating": 4.77196,
+   "count": 1491,
+   "ratingNow": 4.77196,
+   "countNow": 1491
+  },
+  "ms_copilot": {
+   "id": 541164041,
+   "rating": 4.77667,
+   "count": 60323,
+   "ratingNow": 4.77667,
+   "countNow": 60323
+  },
+  "copilot": {
+   "id": 1477376905,
+   "rating": 4.88821,
+   "count": 3766,
+   "ratingNow": 4.88821,
+   "countNow": 3766
+  },
+  "grok": {
+   "id": 6670324846,
+   "rating": 4.85311,
+   "count": 62294,
+   "ratingNow": 4.85311,
+   "countNow": 62294
+  },
+  "deepseek": {
+   "id": 6737597349,
+   "rating": 3.45427,
+   "count": 328,
+   "ratingNow": 3.45427,
+   "countNow": 328
+  },
+  "modu_gov": {
+   "id": 1615345993,
+   "rating": 4.68839,
+   "count": 135270,
+   "ratingNow": 4.68839,
+   "countNow": 135270
+  },
+  "modu_call": {
+   "id": 1615345993,
+   "rating": 4.68839,
+   "count": 135270,
+   "ratingNow": 4.68839,
+   "countNow": 135270
+  },
+  "modu_kt": {
+   "id": 6824723650,
+   "rating": 4.30508,
+   "count": 59,
+   "ratingNow": 4.30508,
+   "countNow": 59
+  },
+  "pickle": {
+   "id": 6795790129,
+   "rating": 4.85959,
+   "count": 86734,
+   "ratingNow": 4.85959,
+   "countNow": 86734
+  },
+  "muse": {
+   "id": 6760173601,
+   "rating": 4.8042,
+   "count": 28478,
+   "ratingNow": 4.8042,
+   "countNow": 28478
+  },
+  "suno": {
+   "id": 6480136315,
+   "rating": 4.87223,
+   "count": 26917,
+   "ratingNow": 4.87223,
+   "countNow": 26917
+  },
+  "ideogram": {
+   "id": 6476790495,
+   "rating": 4.83929,
+   "count": 56,
+   "ratingNow": 4.83929,
+   "countNow": 56
+  },
+  "google_ai": {
+   "id": 284815942,
+   "rating": 4.47178,
+   "count": 57906,
+   "ratingNow": 4.47178,
+   "countNow": 57906
+  },
+  "phone_translate": {
+   "id": 414706506,
+   "rating": 4.12547,
+   "count": 3714,
+   "ratingNow": 4.12547,
+   "countNow": 3714
+  }
+ },
+ "arena": {
+  "gov_public": {
+   "config": "text_style_control",
+   "category": "industry_legal_and_government",
+   "models": 401,
+   "services": {
+    "chatgpt": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1542.7,
+     "lower": 1501.92,
+     "upper": 1583.47,
+     "votes": 213,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "dots": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1542.7,
+     "lower": 1501.92,
+     "upper": 1583.47,
+     "votes": 213,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "gemini": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1539.91,
+     "lower": 1518.54,
+     "upper": 1561.28,
+     "votes": 853,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "google_ai": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1539.91,
+     "lower": 1518.54,
+     "upper": 1561.28,
+     "votes": 853,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "gemini_cli": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1539.91,
+     "lower": 1518.54,
+     "upper": 1561.28,
+     "votes": 853,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "nano": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1539.91,
+     "lower": 1518.54,
+     "upper": 1561.28,
+     "votes": 853,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "muse": {
+     "model": "Muse Wonder (Max)",
+     "org": "meta",
+     "rating": 1527.19,
+     "lower": 1512.14,
+     "upper": 1542.23,
+     "votes": 1844,
+     "rank": 4,
+     "published": "2026-12-20"
+    },
+    "claude": {
+     "model": "Claude Opus 5.5 (High)",
+     "org": "anthropic",
+     "rating": 1512.48,
+     "lower": 1497.26,
+     "upper": 1527.7,
+     "votes": 1864,
+     "rank": 5,
+     "published": "2026-12-20"
+    },
+    "duet": {
+     "model": "Claude Opus 5.5 (High)",
+     "org": "anthropic",
+     "rating": 1512.48,
+     "lower": 1497.26,
+     "upper": 1527.7,
+     "votes": 1864,
+     "rank": 5,
+     "published": "2026-12-20"
+    },
+    "zai": {
+     "model": "GLM-5.2 (Max)",
+     "org": "zai",
+     "rating": 1494.13,
+     "lower": 1484.44,
+     "upper": 1503.83,
+     "votes": 4288,
+     "rank": 32,
+     "published": "2026-12-20"
+    },
+    "deepseek": {
+     "model": "DeepSeek-V4-Pro (High, 20260813)",
+     "org": "deepseek",
+     "rating": 1484.27,
+     "lower": 1463.38,
+     "upper": 1505.17,
+     "votes": 797,
+     "rank": 37,
+     "published": "2026-12-20"
+    },
+    "grok": {
+     "model": "Grok 4.5",
+     "org": "xai",
+     "rating": 1478.85,
+     "lower": 1467.71,
+     "upper": 1489.99,
+     "votes": 3211,
+     "rank": 49,
+     "published": "2026-12-20"
+    }
+   }
+  },
+  "mail_calendar": {
+   "config": "text_style_control",
+   "category": "industry_business_and_management_and_financial_operations",
+   "models": 425,
+   "services": {
+    "chatgpt": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1537.49,
+     "lower": 1510.01,
+     "upper": 1564.98,
+     "votes": 520,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "dots": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1537.49,
+     "lower": 1510.01,
+     "upper": 1564.98,
+     "votes": 520,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "gemini": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1521.27,
+     "lower": 1506.94,
+     "upper": 1535.61,
+     "votes": 1835,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "google_ai": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1521.27,
+     "lower": 1506.94,
+     "upper": 1535.61,
+     "votes": 1835,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "gemini_cli": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1521.27,
+     "lower": 1506.94,
+     "upper": 1535.61,
+     "votes": 1835,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "nano": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1521.27,
+     "lower": 1506.94,
+     "upper": 1535.61,
+     "votes": 1835,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "claude": {
+     "model": "Claude Opus 4.7 (High)",
+     "org": "anthropic",
+     "rating": 1508.57,
+     "lower": 1502.09,
+     "upper": 1515.05,
+     "votes": 12805,
+     "rank": 4,
+     "published": "2026-12-20"
+    },
+    "duet": {
+     "model": "Claude Opus 4.7 (High)",
+     "org": "anthropic",
+     "rating": 1508.57,
+     "lower": 1502.09,
+     "upper": 1515.05,
+     "votes": 12805,
+     "rank": 4,
+     "published": "2026-12-20"
+    },
+    "muse": {
+     "model": "Muse Wonder (Max)",
+     "org": "meta",
+     "rating": 1507.43,
+     "lower": 1497.07,
+     "upper": 1517.79,
+     "votes": 3977,
+     "rank": 5,
+     "published": "2026-12-20"
+    },
+    "zai": {
+     "model": "GLM-5.3 (Max)",
+     "org": "zai",
+     "rating": 1475.15,
+     "lower": 1467.27,
+     "upper": 1483.02,
+     "votes": 7323,
+     "rank": 40,
+     "published": "2026-12-20"
+    },
+    "grok": {
+     "model": "Grok 4.20 Beta 1",
+     "org": "xai",
+     "rating": 1468.94,
+     "lower": 1460.35,
+     "upper": 1477.54,
+     "votes": 5295,
+     "rank": 48,
+     "published": "2026-12-20"
+    },
+    "deepseek": {
+     "model": "DeepSeek-V4-Pro (High, 20260813)",
+     "org": "deepseek",
+     "rating": 1467.96,
+     "lower": 1453.65,
+     "upper": 1482.27,
+     "votes": 1754,
+     "rank": 50,
+     "published": "2026-12-20"
+    }
+   }
+  },
+  "office_doc": {
+   "config": "document_style_control",
+   "category": "overall",
+   "models": 50,
+   "services": {
+    "claude": {
+     "model": "Claude Fable 5 (High)",
+     "org": "anthropic",
+     "rating": 1500.21,
+     "lower": 1493.45,
+     "upper": 1506.98,
+     "votes": 12282,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "duet": {
+     "model": "Claude Fable 5 (High)",
+     "org": "anthropic",
+     "rating": 1500.21,
+     "lower": 1493.45,
+     "upper": 1506.98,
+     "votes": 12282,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "chatgpt": {
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "openai",
+     "rating": 1484.07,
+     "lower": 1477.56,
+     "upper": 1490.57,
+     "votes": 12445,
+     "rank": 9,
+     "published": "2026-12-20"
+    },
+    "dots": {
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "openai",
+     "rating": 1484.07,
+     "lower": 1477.56,
+     "upper": 1490.57,
+     "votes": 12445,
+     "rank": 9,
+     "published": "2026-12-20"
+    },
+    "muse": {
+     "model": "Muse Spark 1.1",
+     "org": "meta",
+     "rating": 1479.4,
+     "lower": 1472.15,
+     "upper": 1486.66,
+     "votes": 8848,
+     "rank": 12,
+     "published": "2026-12-20"
+    },
+    "gemini": {
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "google",
+     "rating": 1472.64,
+     "lower": 1465.65,
+     "upper": 1479.63,
+     "votes": 11690,
+     "rank": 18,
+     "published": "2026-12-20"
+    },
+    "google_ai": {
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "google",
+     "rating": 1472.64,
+     "lower": 1465.65,
+     "upper": 1479.63,
+     "votes": 11690,
+     "rank": 18,
+     "published": "2026-12-20"
+    },
+    "gemini_cli": {
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "google",
+     "rating": 1472.64,
+     "lower": 1465.65,
+     "upper": 1479.63,
+     "votes": 11690,
+     "rank": 18,
+     "published": "2026-12-20"
+    },
+    "nano": {
+     "model": "Gemini 3.7 Flash (High)",
+     "org": "google",
+     "rating": 1472.64,
+     "lower": 1465.65,
+     "upper": 1479.63,
+     "votes": 11690,
+     "rank": 18,
+     "published": "2026-12-20"
+    },
+    "grok": {
+     "model": "Grok 4.5",
+     "org": "xai",
+     "rating": 1466.22,
+     "lower": 1458.46,
+     "upper": 1473.98,
+     "votes": 7371,
+     "rank": 24,
+     "published": "2026-12-20"
+    }
+   }
+  },
+  "deep_research": {
+   "config": "search_style_control",
+   "category": "overall",
+   "models": 45,
+   "services": {
+    "chatgpt": {
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "openai",
+     "rating": 1253.64,
+     "lower": 1247.01,
+     "upper": 1260.27,
+     "votes": 68265,
+     "rank": 1,
+     "published": "2026-11-19"
+    },
+    "dots": {
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "openai",
+     "rating": 1253.64,
+     "lower": 1247.01,
+     "upper": 1260.27,
+     "votes": 68265,
+     "rank": 1,
+     "published": "2026-11-19"
+    },
+    "claude": {
+     "model": "Claude Fable 5 (High)",
+     "org": "anthropic",
+     "rating": 1228.34,
+     "lower": 1221.58,
+     "upper": 1235.09,
+     "votes": 69017,
+     "rank": 6,
+     "published": "2026-11-19"
+    },
+    "duet": {
+     "model": "Claude Fable 5 (High)",
+     "org": "anthropic",
+     "rating": 1228.34,
+     "lower": 1221.58,
+     "upper": 1235.09,
+     "votes": 69017,
+     "rank": 6,
+     "published": "2026-11-19"
+    },
+    "gemini": {
+     "model": "Gemini 3.1 Pro (Grounding)",
+     "org": "google",
+     "rating": 1209.45,
+     "lower": 1204.85,
+     "upper": 1214.06,
+     "votes": 185144,
+     "rank": 15,
+     "published": "2026-11-19"
+    },
+    "google_ai": {
+     "model": "Gemini 3.1 Pro (Grounding)",
+     "org": "google",
+     "rating": 1209.45,
+     "lower": 1204.85,
+     "upper": 1214.06,
+     "votes": 185144,
+     "rank": 15,
+     "published": "2026-11-19"
+    },
+    "gemini_cli": {
+     "model": "Gemini 3.1 Pro (Grounding)",
+     "org": "google",
+     "rating": 1209.45,
+     "lower": 1204.85,
+     "upper": 1214.06,
+     "votes": 185144,
+     "rank": 15,
+     "published": "2026-11-19"
+    },
+    "nano": {
+     "model": "Gemini 3.1 Pro (Grounding)",
+     "org": "google",
+     "rating": 1209.45,
+     "lower": 1204.85,
+     "upper": 1214.06,
+     "votes": 185144,
+     "rank": 15,
+     "published": "2026-11-19"
+    },
+    "grok": {
+     "model": "Grok 4.20 Multi-Agent Beta (0309)",
+     "org": "xai",
+     "rating": 1207.02,
+     "lower": 1201.33,
+     "upper": 1212.72,
+     "votes": 120496,
+     "rank": 17,
+     "published": "2026-11-19"
+    },
+    "perplexity": {
+     "model": "Sonar Pro (High)",
+     "org": "perplexity",
+     "rating": 1142.29,
+     "lower": 1136.27,
+     "upper": 1148.32,
+     "votes": 28611,
+     "rank": 40,
+     "published": "2026-11-19"
+    }
+   }
+  },
+  "translation_lang": {
+   "config": "text_style_control",
+   "category": "korean",
+   "models": 296,
+   "services": {
+    "gemini": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1514.33,
+     "lower": 1485.52,
+     "upper": 1543.15,
+     "votes": 533,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "google_ai": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1514.33,
+     "lower": 1485.52,
+     "upper": 1543.15,
+     "votes": 533,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "gemini_cli": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1514.33,
+     "lower": 1485.52,
+     "upper": 1543.15,
+     "votes": 533,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "nano": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1514.33,
+     "lower": 1485.52,
+     "upper": 1543.15,
+     "votes": 533,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "claude": {
+     "model": "Claude Opus 5.5 (High)",
+     "org": "anthropic",
+     "rating": 1504.07,
+     "lower": 1469.83,
+     "upper": 1538.31,
+     "votes": 345,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "duet": {
+     "model": "Claude Opus 5.5 (High)",
+     "org": "anthropic",
+     "rating": 1504.07,
+     "lower": 1469.83,
+     "upper": 1538.31,
+     "votes": 345,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "muse": {
+     "model": "Muse Spark 1.3 (Max)",
+     "org": "meta",
+     "rating": 1480.32,
+     "lower": 1453.98,
+     "upper": 1506.66,
+     "votes": 565,
+     "rank": 8,
+     "published": "2026-12-20"
+    },
+    "chatgpt": {
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "openai",
+     "rating": 1463.4,
+     "lower": 1441.31,
+     "upper": 1485.49,
+     "votes": 775,
+     "rank": 14,
+     "published": "2026-12-20"
+    },
+    "dots": {
+     "model": "GPT-5.6 Sol (xHigh)",
+     "org": "openai",
+     "rating": 1463.4,
+     "lower": 1441.31,
+     "upper": 1485.49,
+     "votes": 775,
+     "rank": 14,
+     "published": "2026-12-20"
+    },
+    "grok": {
+     "model": "Grok 4.20 Beta 1",
+     "org": "xai",
+     "rating": 1446.13,
+     "lower": 1417.79,
+     "upper": 1474.46,
+     "votes": 463,
+     "rank": 30,
+     "published": "2026-12-20"
+    },
+    "zai": {
+     "model": "GLM-5.3 (Max)",
+     "org": "zai",
+     "rating": 1441.7,
+     "lower": 1417.14,
+     "upper": 1466.25,
+     "votes": 610,
+     "rank": 34,
+     "published": "2026-12-20"
+    },
+    "deepseek": {
+     "model": "DeepSeek-V4-Pro Preview (High)",
+     "org": "deepseek",
+     "rating": 1441.51,
+     "lower": 1421.35,
+     "upper": 1461.67,
+     "votes": 919,
+     "rank": 35,
+     "published": "2026-12-20"
+    }
+   }
+  },
+  "coding_debug": {
+   "config": "text_style_control",
+   "category": "coding",
+   "models": 427,
+   "services": {
+    "chatgpt": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1581.83,
+     "lower": 1559.37,
+     "upper": 1604.29,
+     "votes": 761,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "dots": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1581.83,
+     "lower": 1559.37,
+     "upper": 1604.29,
+     "votes": 761,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "gemini": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1557.72,
+     "lower": 1550.05,
+     "upper": 1565.4,
+     "votes": 9434,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "google_ai": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1557.72,
+     "lower": 1550.05,
+     "upper": 1565.4,
+     "votes": 9434,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "gemini_cli": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1557.72,
+     "lower": 1550.05,
+     "upper": 1565.4,
+     "votes": 9434,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "nano": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1557.72,
+     "lower": 1550.05,
+     "upper": 1565.4,
+     "votes": 9434,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "claude": {
+     "model": "Claude Opus 4.7 (High)",
+     "org": "anthropic",
+     "rating": 1551.44,
+     "lower": 1545.6,
+     "upper": 1557.29,
+     "votes": 18179,
+     "rank": 5,
+     "published": "2026-12-20"
+    },
+    "duet": {
+     "model": "Claude Opus 4.7 (High)",
+     "org": "anthropic",
+     "rating": 1551.44,
+     "lower": 1545.6,
+     "upper": 1557.29,
+     "votes": 18179,
+     "rank": 5,
+     "published": "2026-12-20"
+    },
+    "muse": {
+     "model": "Muse Wonder (Max)",
+     "org": "meta",
+     "rating": 1551.38,
+     "lower": 1542.38,
+     "upper": 1560.37,
+     "votes": 5720,
+     "rank": 6,
+     "published": "2026-12-20"
+    },
+    "zai": {
+     "model": "GLM-5.3-Flash",
+     "org": "zai",
+     "rating": 1527.07,
+     "lower": 1521.11,
+     "upper": 1533.03,
+     "votes": 17272,
+     "rank": 34,
+     "published": "2026-12-20"
+    },
+    "grok": {
+     "model": "Grok 4.5",
+     "org": "xai",
+     "rating": 1514.45,
+     "lower": 1507.8,
+     "upper": 1521.11,
+     "votes": 10738,
+     "rank": 59,
+     "published": "2026-12-20"
+    },
+    "deepseek": {
+     "model": "DeepSeek-V4-Pro (High, 20260813)",
+     "org": "deepseek",
+     "rating": 1503.45,
+     "lower": 1491.89,
+     "upper": 1515.02,
+     "votes": 2714,
+     "rank": 84,
+     "published": "2026-12-20"
+    }
+   }
+  },
+  "sql_data": {
+   "config": "text_style_control",
+   "category": "coding",
+   "models": 427,
+   "services": {
+    "chatgpt": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1581.83,
+     "lower": 1559.37,
+     "upper": 1604.29,
+     "votes": 761,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "dots": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1581.83,
+     "lower": 1559.37,
+     "upper": 1604.29,
+     "votes": 761,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "gemini": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1557.72,
+     "lower": 1550.05,
+     "upper": 1565.4,
+     "votes": 9434,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "google_ai": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1557.72,
+     "lower": 1550.05,
+     "upper": 1565.4,
+     "votes": 9434,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "gemini_cli": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1557.72,
+     "lower": 1550.05,
+     "upper": 1565.4,
+     "votes": 9434,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "nano": {
+     "model": "Gemini 4 Argon (High)",
+     "org": "google",
+     "rating": 1557.72,
+     "lower": 1550.05,
+     "upper": 1565.4,
+     "votes": 9434,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "claude": {
+     "model": "Claude Opus 4.7 (High)",
+     "org": "anthropic",
+     "rating": 1551.44,
+     "lower": 1545.6,
+     "upper": 1557.29,
+     "votes": 18179,
+     "rank": 5,
+     "published": "2026-12-20"
+    },
+    "duet": {
+     "model": "Claude Opus 4.7 (High)",
+     "org": "anthropic",
+     "rating": 1551.44,
+     "lower": 1545.6,
+     "upper": 1557.29,
+     "votes": 18179,
+     "rank": 5,
+     "published": "2026-12-20"
+    },
+    "muse": {
+     "model": "Muse Wonder (Max)",
+     "org": "meta",
+     "rating": 1551.38,
+     "lower": 1542.38,
+     "upper": 1560.37,
+     "votes": 5720,
+     "rank": 6,
+     "published": "2026-12-20"
+    },
+    "zai": {
+     "model": "GLM-5.3-Flash",
+     "org": "zai",
+     "rating": 1527.07,
+     "lower": 1521.11,
+     "upper": 1533.03,
+     "votes": 17272,
+     "rank": 34,
+     "published": "2026-12-20"
+    },
+    "grok": {
+     "model": "Grok 4.5",
+     "org": "xai",
+     "rating": 1514.45,
+     "lower": 1507.8,
+     "upper": 1521.11,
+     "votes": 10738,
+     "rank": 59,
+     "published": "2026-12-20"
+    },
+    "deepseek": {
+     "model": "DeepSeek-V4-Pro (High, 20260813)",
+     "org": "deepseek",
+     "rating": 1503.45,
+     "lower": 1491.89,
+     "upper": 1515.02,
+     "votes": 2714,
+     "rank": 84,
+     "published": "2026-12-20"
+    }
+   }
+  },
+  "image_design": {
+   "config": "text_to_image",
+   "category": "overall",
+   "models": 90,
+   "services": {
+    "chatgpt": {
+     "model": "GPT-Image-2.5 Sunburst",
+     "org": "openai",
+     "rating": 1428.46,
+     "lower": 1424.24,
+     "upper": 1432.69,
+     "votes": 106442,
+     "rank": 1,
+     "published": "2026-12-16"
+    },
+    "dots": {
+     "model": "GPT-Image-2.5 Sunburst",
+     "org": "openai",
+     "rating": 1428.46,
+     "lower": 1424.24,
+     "upper": 1432.69,
+     "votes": 106442,
+     "rank": 1,
+     "published": "2026-12-16"
+    },
+    "muse": {
+     "model": "Muse Image 2",
+     "org": "meta",
+     "rating": 1367.51,
+     "lower": 1359.06,
+     "upper": 1375.96,
+     "votes": 7059,
+     "rank": 7,
+     "published": "2026-12-16"
+    },
+    "gemini": {
+     "model": "Gemini Nano Banana 3",
+     "org": "google",
+     "rating": 1340.87,
+     "lower": 1331.37,
+     "upper": 1350.36,
+     "votes": 9072,
+     "rank": 8,
+     "published": "2026-12-16"
+    },
+    "google_ai": {
+     "model": "Gemini Nano Banana 3",
+     "org": "google",
+     "rating": 1340.87,
+     "lower": 1331.37,
+     "upper": 1350.36,
+     "votes": 9072,
+     "rank": 8,
+     "published": "2026-12-16"
+    },
+    "gemini_cli": {
+     "model": "Gemini Nano Banana 3",
+     "org": "google",
+     "rating": 1340.87,
+     "lower": 1331.37,
+     "upper": 1350.36,
+     "votes": 9072,
+     "rank": 8,
+     "published": "2026-12-16"
+    },
+    "nano": {
+     "model": "Gemini Nano Banana 3",
+     "org": "google",
+     "rating": 1340.87,
+     "lower": 1331.37,
+     "upper": 1350.36,
+     "votes": 9072,
+     "rank": 8,
+     "published": "2026-12-16"
+    },
+    "grok": {
+     "model": "Grok Imagine Image 2.0",
+     "org": "xai",
+     "rating": 1317.76,
+     "lower": 1310.3,
+     "upper": 1325.23,
+     "votes": 9871,
+     "rank": 10,
+     "published": "2026-12-16"
+    },
+    "ideogram": {
+     "model": "Ideogram 4.0 (Quality)",
+     "org": "ideogram",
+     "rating": 1196.43,
+     "lower": 1193.04,
+     "upper": 1199.83,
+     "votes": 101340,
+     "rank": 27,
+     "published": "2026-12-16"
+    },
+    "zai": {
+     "model": "GLM-Image",
+     "org": "zai",
+     "rating": 1011.89,
+     "lower": 1002.95,
+     "upper": 1020.83,
+     "votes": 4750,
+     "rank": 84,
+     "published": "2026-12-16"
+    }
+   }
+  },
+  "media_sns_content": {
+   "config": "text_style_control",
+   "category": "creative_writing",
+   "models": 430,
+   "services": {
+    "gemini": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1545.58,
+     "lower": 1533.03,
+     "upper": 1558.12,
+     "votes": 3021,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "google_ai": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1545.58,
+     "lower": 1533.03,
+     "upper": 1558.12,
+     "votes": 3021,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "gemini_cli": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1545.58,
+     "lower": 1533.03,
+     "upper": 1558.12,
+     "votes": 3021,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "nano": {
+     "model": "Gemini 4 Carbon (High)",
+     "org": "google",
+     "rating": 1545.58,
+     "lower": 1533.03,
+     "upper": 1558.12,
+     "votes": 3021,
+     "rank": 1,
+     "published": "2026-12-20"
+    },
+    "chatgpt": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1542.62,
+     "lower": 1521.83,
+     "upper": 1563.41,
+     "votes": 1059,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "dots": {
+     "model": "GPT-6.3 Astra (Max)",
+     "org": "openai",
+     "rating": 1542.62,
+     "lower": 1521.83,
+     "upper": 1563.41,
+     "votes": 1059,
+     "rank": 2,
+     "published": "2026-12-20"
+    },
+    "claude": {
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "anthropic",
+     "rating": 1525.07,
+     "lower": 1511.6,
+     "upper": 1538.55,
+     "votes": 2403,
+     "rank": 4,
+     "published": "2026-12-20"
+    },
+    "duet": {
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "anthropic",
+     "rating": 1525.07,
+     "lower": 1511.6,
+     "upper": 1538.55,
+     "votes": 2403,
+     "rank": 4,
+     "published": "2026-12-20"
+    },
+    "muse": {
+     "model": "Muse Wonder (Max)",
+     "org": "meta",
+     "rating": 1485.83,
+     "lower": 1476.54,
+     "upper": 1495.12,
+     "votes": 5902,
+     "rank": 15,
+     "published": "2026-12-20"
+    },
+    "grok": {
+     "model": "Grok 4.20 Beta 1",
+     "org": "xai",
+     "rating": 1464.38,
+     "lower": 1454.64,
+     "upper": 1474.12,
+     "votes": 4089,
+     "rank": 30,
+     "published": "2026-12-20"
+    },
+    "zai": {
+     "model": "GLM-5.3 (Max)",
+     "org": "zai",
+     "rating": 1453.96,
+     "lower": 1446.63,
+     "upper": 1461.3,
+     "votes": 9928,
+     "rank": 41,
+     "published": "2026-12-20"
+    },
+    "deepseek": {
+     "model": "DeepSeek-V4-Pro",
+     "org": "deepseek",
+     "rating": 1446.39,
+     "lower": 1439.11,
+     "upper": 1453.67,
+     "votes": 9476,
+     "rank": 58,
+     "published": "2026-12-20"
+    }
+   }
+  }
+ }
+}
