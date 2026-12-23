@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": "FORK Score v2.3",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "simulated": true,
  "domains": [
   {
@@ -13,7 +13,7 @@
      "name": "모두의 AI (에이닷올·톡톡박사·이음큐브)",
      "score": 74.35,
      "sample": 510,
-     "sigma": 2.67
+     "sigma": 2.66
     },
     {
      "id": "pickle",
@@ -21,7 +21,7 @@
      "name": "피클 (Pickle)",
      "score": 56.77,
      "sample": 210,
-     "sigma": 16.08
+     "sigma": 16.09
     }
    ]
   },
@@ -34,7 +34,7 @@
      "name": "피클 (Pickle)",
      "score": 70.41,
      "sample": 480,
-     "sigma": 5.46
+     "sigma": 5.48
     },
     {
      "id": "modu_ai_adot",
@@ -61,9 +61,9 @@
      "id": "meta_muse_travel",
      "service": "muse",
      "name": "메타 뮤즈 (마이리얼트립·해외여행 제휴)",
-     "score": 69.97,
+     "score": 69.98,
      "sample": 260,
-     "sigma": 6.29
+     "sigma": 6.32
     },
     {
      "id": "pickle_travel",
@@ -71,7 +71,7 @@
      "name": "피클 (Pickle)",
      "score": 60.4,
      "sample": 240,
-     "sigma": 12.79
+     "sigma": 12.8
     }
    ]
   },
@@ -82,9 +82,9 @@
      "id": "meta_muse_shop",
      "service": "muse",
      "name": "메타 뮤즈 (무신사·G마켓·11번가 제휴)",
-     "score": 72.9,
+     "score": 72.92,
      "sample": 340,
-     "sigma": 5.44
+     "sigma": 5.47
     },
     {
      "id": "pickle_shop",
@@ -92,7 +92,7 @@
      "name": "피클 (최저가·구독 해지 대행)",
      "score": 62.64,
      "sample": 310,
-     "sigma": 11
+     "sigma": 11.01
     }
    ]
   },
@@ -103,25 +103,25 @@
      "id": "meta_muse_cal",
      "service": "muse",
      "name": "메타 뮤즈 (능동 알림·일정 정리)",
-     "score": 73.02,
+     "score": 73.04,
      "sample": 280,
-     "sigma": 7.19
+     "sigma": 7.2
     },
     {
      "id": "pickle_mail",
      "service": "pickle",
      "name": "피클 (영수증·광고 메일 정리)",
-     "score": 65.41,
+     "score": 65.43,
      "sample": 230,
-     "sigma": 9.52
+     "sigma": 9.54
     },
     {
      "id": "claude_duet_mail",
      "service": "duet",
      "name": "클로드 듀엣 (오피스 메일·슬랙 비서)",
-     "score": 61.85,
+     "score": 62.31,
      "sample": 290,
-     "sigma": 6.61
+     "sigma": 6.23
     }
    ]
   },
@@ -132,15 +132,15 @@
      "id": "modu_ai_doc",
      "service": "modu_kt",
      "name": "모두의 AI (KT 이음큐브 문서·행정)",
-     "score": 66.18,
+     "score": 66.22,
      "sample": 280,
-     "sigma": 1.02
+     "sigma": 1
     },
     {
      "id": "gemini_free_doc",
      "service": "gemini",
      "name": "Gemini 무료 티어 (긴 문서·구글 독스)",
-     "score": 66.05,
+     "score": 66.06,
      "sample": 460,
      "sigma": 11.29
     },
@@ -148,9 +148,9 @@
      "id": "claude_duet_doc",
      "service": "duet",
      "name": "클로드 듀엣 (Claude Duet)",
-     "score": 62.13,
+     "score": 62.6,
      "sample": 320,
-     "sigma": 6.71
+     "sigma": 6.27
     }
    ]
   },
@@ -184,7 +184,7 @@
      "name": "Gemini 무료 티어 (맥락·뉘앙스 번역)",
      "score": 74.64,
      "sample": 380,
-     "sigma": 6.92
+     "sigma": 6.93
     },
     {
      "id": "deepl_free",
@@ -266,9 +266,9 @@
      "id": "meta_muse_sns",
      "service": "muse",
      "name": "메타 뮤즈 (인스타·스레드 콘텐츠 연동)",
-     "score": 74.12,
+     "score": 74.13,
      "sample": 310,
-     "sigma": 6.08
+     "sigma": 6.09
     },
     {
      "id": "suno_free",
