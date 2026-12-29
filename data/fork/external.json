@@ -1,6 +1,6 @@
 {
  "format": 1,
- "day": "2026-12-28",
+ "day": "2026-12-29",
  "sources": {
   "appstore": "Apple App Store (KR), itunes.apple.com/lookup",
   "arena": "Arena (lmarena.ai), huggingface.co/datasets/lmarena-ai/leaderboard-dataset, CC BY 4.0"
@@ -8,80 +8,80 @@
  "appstore": {
   "chatgpt": {
    "id": 6448311069,
-   "rating": 4.76717,
-   "count": 921084,
-   "ratingNow": 4.76717,
-   "countNow": 921084
+   "rating": 4.7671,
+   "count": 922727,
+   "ratingNow": 4.7671,
+   "countNow": 922727
   },
   "dots": {
    "id": 6448311069,
-   "rating": 4.76717,
-   "count": 921084,
-   "ratingNow": 4.76717,
-   "countNow": 921084
+   "rating": 4.7671,
+   "count": 922727,
+   "ratingNow": 4.7671,
+   "countNow": 922727
   },
   "gemini": {
    "id": 6477489729,
-   "rating": 4.76278,
-   "count": 458424,
-   "ratingNow": 4.76278,
-   "countNow": 458424
+   "rating": 4.7629,
+   "count": 459098,
+   "ratingNow": 4.7629,
+   "countNow": 459098
   },
   "nano": {
    "id": 6477489729,
-   "rating": 4.76278,
-   "count": 458424,
-   "ratingNow": 4.76278,
-   "countNow": 458424
+   "rating": 4.7629,
+   "count": 459098,
+   "ratingNow": 4.7629,
+   "countNow": 459098
   },
   "claude": {
    "id": 6473753684,
-   "rating": 4.74017,
-   "count": 36939,
-   "ratingNow": 4.74017,
-   "countNow": 36939
+   "rating": 4.74076,
+   "count": 37135,
+   "ratingNow": 4.74076,
+   "countNow": 37135
   },
   "duet": {
    "id": 6803276000,
-   "rating": 4.82801,
-   "count": 814,
-   "ratingNow": 4.82801,
-   "countNow": 814
+   "rating": 4.81642,
+   "count": 877,
+   "ratingNow": 4.81642,
+   "countNow": 877
   },
   "perplexity": {
    "id": 1668000334,
-   "rating": 4.81468,
-   "count": 94242,
-   "ratingNow": 4.81468,
-   "countNow": 94242
+   "rating": 4.8146,
+   "count": 94259,
+   "ratingNow": 4.8146,
+   "countNow": 94259
   },
   "deepl": {
    "id": 1552407475,
-   "rating": 4.77573,
-   "count": 1516,
-   "ratingNow": 4.77573,
-   "countNow": 1516
+   "rating": 4.77616,
+   "count": 1519,
+   "ratingNow": 4.77616,
+   "countNow": 1519
   },
   "ms_copilot": {
    "id": 541164041,
-   "rating": 4.77668,
-   "count": 60398,
-   "ratingNow": 4.77668,
-   "countNow": 60398
+   "rating": 4.77664,
+   "count": 60413,
+   "ratingNow": 4.77664,
+   "countNow": 60413
   },
   "copilot": {
    "id": 1477376905,
-   "rating": 4.88823,
-   "count": 3785,
-   "ratingNow": 4.88823,
-   "countNow": 3785
+   "rating": 4.88835,
+   "count": 3789,
+   "ratingNow": 4.88835,
+   "countNow": 3789
   },
   "grok": {
    "id": 6670324846,
-   "rating": 4.85301,
-   "count": 62611,
-   "ratingNow": 4.85301,
-   "countNow": 62611
+   "rating": 4.85275,
+   "count": 62704,
+   "ratingNow": 4.85275,
+   "countNow": 62704
   },
   "deepseek": {
    "id": 6737597349,
@@ -92,45 +92,45 @@
   },
   "modu_gov": {
    "id": 1615345993,
-   "rating": 4.68741,
-   "count": 135612,
-   "ratingNow": 4.68741,
-   "countNow": 135612
+   "rating": 4.68731,
+   "count": 135658,
+   "ratingNow": 4.68731,
+   "countNow": 135658
   },
   "modu_call": {
    "id": 1615345993,
-   "rating": 4.68741,
-   "count": 135612,
-   "ratingNow": 4.68741,
-   "countNow": 135612
+   "rating": 4.68731,
+   "count": 135658,
+   "ratingNow": 4.68731,
+   "countNow": 135658
   },
   "modu_kt": {
    "id": 6824723650,
-   "rating": 4.25397,
-   "count": 63,
-   "ratingNow": 4.25397,
-   "countNow": 63
+   "rating": 4.1875,
+   "count": 64,
+   "ratingNow": 4.1875,
+   "countNow": 64
   },
   "pickle": {
    "id": 6795790129,
-   "rating": 4.86088,
-   "count": 105657,
-   "ratingNow": 4.86088,
-   "countNow": 105657
+   "rating": 4.86053,
+   "count": 109592,
+   "ratingNow": 4.86053,
+   "countNow": 109592
   },
   "muse": {
    "id": 6760173601,
-   "rating": 4.81114,
-   "count": 36817,
-   "ratingNow": 4.81114,
-   "countNow": 36817
+   "rating": 4.81099,
+   "count": 38394,
+   "ratingNow": 4.81099,
+   "countNow": 38394
   },
   "suno": {
    "id": 6480136315,
-   "rating": 4.87212,
-   "count": 27181,
-   "ratingNow": 4.87212,
-   "countNow": 27181
+   "rating": 4.8722,
+   "count": 27246,
+   "ratingNow": 4.8722,
+   "countNow": 27246
   },
   "ideogram": {
    "id": 6476790495,
@@ -141,10 +141,10 @@
   },
   "google_ai": {
    "id": 284815942,
-   "rating": 4.472,
-   "count": 58223,
-   "ratingNow": 4.472,
-   "countNow": 58223
+   "rating": 4.47194,
+   "count": 58295,
+   "ratingNow": 4.47194,
+   "countNow": 58295
   },
   "phone_translate": {
    "id": 414706506,

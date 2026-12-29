@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": "FORK Score v2.3",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "simulated": true,
  "domains": [
   {
@@ -21,7 +21,7 @@
      "name": "피클 (Pickle)",
      "score": 56.78,
      "sample": 210,
-     "sigma": 16.11
+     "sigma": 16.1
     }
    ]
   },
@@ -40,7 +40,7 @@
      "id": "modu_ai_adot",
      "service": "modu_call",
      "name": "모두의 AI (SKT 에이닷올 통화 대행)",
-     "score": 69.06,
+     "score": 69.05,
      "sample": 290,
      "sigma": 8.09
     }
@@ -63,7 +63,7 @@
      "name": "메타 뮤즈 (마이리얼트립·해외여행 제휴)",
      "score": 70.01,
      "sample": 260,
-     "sigma": 6.41
+     "sigma": 6.42
     },
     {
      "id": "pickle_travel",
@@ -71,7 +71,7 @@
      "name": "피클 (Pickle)",
      "score": 60.41,
      "sample": 240,
-     "sigma": 12.82
+     "sigma": 12.81
     }
    ]
   },
@@ -105,7 +105,7 @@
      "name": "메타 뮤즈 (능동 알림·일정 정리)",
      "score": 73.14,
      "sample": 280,
-     "sigma": 7.3
+     "sigma": 7.31
     },
     {
      "id": "pickle_mail",
@@ -119,9 +119,9 @@
      "id": "claude_duet_mail",
      "service": "duet",
      "name": "클로드 듀엣 (오피스 메일·슬랙 비서)",
-     "score": 63.26,
+     "score": 63.31,
      "sample": 290,
-     "sigma": 5.45
+     "sigma": 5.42
     }
    ]
   },
@@ -140,17 +140,17 @@
      "id": "modu_ai_doc",
      "service": "modu_kt",
      "name": "모두의 AI (KT 이음큐브 문서·행정)",
-     "score": 66.2,
+     "score": 66.12,
      "sample": 280,
-     "sigma": 1.07
+     "sigma": 1.16
     },
     {
      "id": "claude_duet_doc",
      "service": "duet",
      "name": "클로드 듀엣 (Claude Duet)",
-     "score": 63.54,
+     "score": 63.6,
      "sample": 320,
-     "sigma": 4.59
+     "sigma": 4.55
     }
    ]
   },
@@ -232,7 +232,7 @@
      "id": "chatgpt_free_sql",
      "service": "chatgpt",
      "name": "ChatGPT 무료 티어 (SQL 작성·튜닝)",
-     "score": 71.69,
+     "score": 71.68,
      "sample": 450,
      "sigma": 6.41
     }
