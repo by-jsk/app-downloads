@@ -1,6 +1,6 @@
 {
  "format": 1,
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "sources": {
   "appstore": "Apple App Store (KR), itunes.apple.com/lookup",
   "arena": "Arena (lmarena.ai), huggingface.co/datasets/lmarena-ai/leaderboard-dataset, CC BY 4.0"
