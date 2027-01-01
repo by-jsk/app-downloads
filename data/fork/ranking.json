@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": "FORK Score v2.3",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "simulated": true,
  "domains": [
   {
@@ -13,15 +13,15 @@
      "name": "모두의 AI (에이닷올·톡톡박사·이음큐브)",
      "score": 74.34,
      "sample": 510,
-     "sigma": 2.65
+     "sigma": 2.64
     },
     {
      "id": "pickle",
      "service": "pickle",
      "name": "피클 (Pickle)",
-     "score": 56.78,
+     "score": 56.79,
      "sample": 210,
-     "sigma": 16.11
+     "sigma": 16.14
     }
    ]
   },
@@ -32,9 +32,9 @@
      "id": "pickle",
      "service": "pickle",
      "name": "피클 (Pickle)",
-     "score": 70.42,
+     "score": 70.43,
      "sample": 480,
-     "sigma": 5.5
+     "sigma": 5.52
     },
     {
      "id": "modu_ai_adot",
@@ -61,17 +61,17 @@
      "id": "meta_muse_travel",
      "service": "muse",
      "name": "메타 뮤즈 (마이리얼트립·해외여행 제휴)",
-     "score": 70.02,
+     "score": 70.04,
      "sample": 260,
-     "sigma": 6.43
+     "sigma": 6.49
     },
     {
      "id": "pickle_travel",
      "service": "pickle",
      "name": "피클 (Pickle)",
-     "score": 60.41,
+     "score": 60.42,
      "sample": 240,
-     "sigma": 12.82
+     "sigma": 12.85
     }
    ]
   },
@@ -82,17 +82,17 @@
      "id": "meta_muse_shop",
      "service": "muse",
      "name": "메타 뮤즈 (무신사·G마켓·11번가 제휴)",
-     "score": 72.97,
+     "score": 72.99,
      "sample": 340,
-     "sigma": 5.58
+     "sigma": 5.64
     },
     {
      "id": "pickle_shop",
      "service": "pickle",
      "name": "피클 (최저가·구독 해지 대행)",
-     "score": 62.65,
+     "score": 62.66,
      "sample": 310,
-     "sigma": 11.03
+     "sigma": 11.06
     }
    ]
   },
@@ -103,25 +103,25 @@
      "id": "meta_muse_cal",
      "service": "muse",
      "name": "메타 뮤즈 (능동 알림·일정 정리)",
-     "score": 73.15,
+     "score": 73.18,
      "sample": 280,
-     "sigma": 7.31
+     "sigma": 7.33
     },
     {
      "id": "pickle_mail",
      "service": "pickle",
      "name": "피클 (영수증·광고 메일 정리)",
-     "score": 65.48,
+     "score": 65.5,
      "sample": 230,
-     "sigma": 9.56
+     "sigma": 9.58
     },
     {
      "id": "claude_duet_mail",
      "service": "duet",
      "name": "클로드 듀엣 (오피스 메일·슬랙 비서)",
-     "score": 63.39,
+     "score": 63.62,
      "sample": 290,
-     "sigma": 5.38
+     "sigma": 5.27
     }
    ]
   },
@@ -132,7 +132,7 @@
      "id": "gemini_free_doc",
      "service": "gemini",
      "name": "Gemini 무료 티어 (긴 문서·구글 독스)",
-     "score": 67.67,
+     "score": 67.69,
      "sample": 460,
      "sigma": 9.33
     },
@@ -140,7 +140,7 @@
      "id": "modu_ai_doc",
      "service": "modu_kt",
      "name": "모두의 AI (KT 이음큐브 문서·행정)",
-     "score": 66.05,
+     "score": 66.07,
      "sample": 280,
      "sigma": 1.23
     },
@@ -148,9 +148,9 @@
      "id": "claude_duet_doc",
      "service": "duet",
      "name": "클로드 듀엣 (Claude Duet)",
-     "score": 63.69,
+     "score": 63.95,
      "sample": 320,
-     "sigma": 4.5
+     "sigma": 4.34
     }
    ]
   },
@@ -190,9 +190,9 @@
      "id": "deepl_free",
      "service": "deepl",
      "name": "DeepL 무료 티어",
-     "score": 71.53,
+     "score": 71.55,
      "sample": 490,
-     "sigma": 2.19
+     "sigma": 2.22
     }
    ]
   },
@@ -213,7 +213,7 @@
      "name": "GitHub Copilot Free",
      "score": 67.77,
      "sample": 480,
-     "sigma": 6.18
+     "sigma": 6.19
     }
    ]
   },
@@ -226,7 +226,7 @@
      "name": "Gemini 무료 티어 (장문 스키마·SQL 분석)",
      "score": 74.18,
      "sample": 310,
-     "sigma": 6.49
+     "sigma": 6.5
     },
     {
      "id": "chatgpt_free_sql",
@@ -245,17 +245,17 @@
      "id": "nano_banana_free",
      "service": "nano",
      "name": "Gemini / Nano Banana 이미지 생성 (무료 티어)",
-     "score": 73.81,
+     "score": 73.62,
      "sample": 370,
-     "sigma": 3.64
+     "sigma": 3.56
     },
     {
      "id": "ideogram_free",
      "service": "ideogram",
      "name": "Ideogram / Leonardo 무료 크레딧",
-     "score": 60.43,
+     "score": 60.2,
      "sample": 280,
-     "sigma": 4.07
+     "sigma": 4.39
     }
    ]
   },
@@ -266,9 +266,9 @@
      "id": "meta_muse_sns",
      "service": "muse",
      "name": "메타 뮤즈 (인스타·스레드 콘텐츠 연동)",
-     "score": 74.15,
+     "score": 74.18,
      "sample": 310,
-     "sigma": 6.09
+     "sigma": 6.12
     },
     {
      "id": "suno_free",
